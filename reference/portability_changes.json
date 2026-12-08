@@ -7713,170 +7713,226 @@
     {
       "path": "reference/source-data/audit_normalised_attribution_summary.csv",
       "original_sha256": "e220ec05904fad9c5738052edbed8ac19660605d29b19485ff9ab20022757e44",
-      "released_sha256": "e220ec05904fad9c5738052edbed8ac19660605d29b19485ff9ab20022757e44",
-      "modified": false
+      "released_sha256": "420ff6c7b216a77132724d6892bf5cc69d58210d5d710f67f6b2c3da36f1a4ad",
+      "modified": true,
+      "release_worktree_sha256": "e220ec05904fad9c5738052edbed8ac19660605d29b19485ff9ab20022757e44",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/audit_support_profit_contributions.csv",
       "original_sha256": "ddf7162c7e2dc4d451ae8f9ea86c9dda2c76914dff791b422a936d92a4416947",
-      "released_sha256": "ddf7162c7e2dc4d451ae8f9ea86c9dda2c76914dff791b422a936d92a4416947",
-      "modified": false
+      "released_sha256": "1a6e3f97e51c457fbcd006b3d0be59c657d096b543020e7437e7f25f4b6308cd",
+      "modified": true,
+      "release_worktree_sha256": "ddf7162c7e2dc4d451ae8f9ea86c9dda2c76914dff791b422a936d92a4416947",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/dependence_annual_summary.csv",
       "original_sha256": "7561d93d2e520ae58172a99606dc8299e8919d2eb5182f328d752b165b6a3e0d",
-      "released_sha256": "7561d93d2e520ae58172a99606dc8299e8919d2eb5182f328d752b165b6a3e0d",
-      "modified": false
+      "released_sha256": "012364ab73521e21b463092c0cb4f98586443c76041e083ce64ff2202bcb3fa9",
+      "modified": true,
+      "release_worktree_sha256": "7561d93d2e520ae58172a99606dc8299e8919d2eb5182f328d752b165b6a3e0d",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/dependence_paired_changes.csv",
       "original_sha256": "4cf1e46a2e3cae177e354d3a893967449197c471bf07917730a3af1d4c297fa1",
-      "released_sha256": "4cf1e46a2e3cae177e354d3a893967449197c471bf07917730a3af1d4c297fa1",
-      "modified": false
+      "released_sha256": "76d28b9a563353c108dec2413cb1093dcb231c422a4696ad3b7e64689e7e4871",
+      "modified": true,
+      "release_worktree_sha256": "4cf1e46a2e3cae177e354d3a893967449197c471bf07917730a3af1d4c297fa1",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/joint_annual_summary.csv",
       "original_sha256": "f8ad597848637fd3855cd0abcd2d0b779658a16e877c3a813486d37064f1e06f",
-      "released_sha256": "f8ad597848637fd3855cd0abcd2d0b779658a16e877c3a813486d37064f1e06f",
-      "modified": false
+      "released_sha256": "42f7067fbff7e2665d36bad6a59f4108c15741910d38a8d6c7e90b4240a88e15",
+      "modified": true,
+      "release_worktree_sha256": "f8ad597848637fd3855cd0abcd2d0b779658a16e877c3a813486d37064f1e06f",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/joint_paired_changes.csv",
       "original_sha256": "8cfa1354e9a0698a31cbf288becbe5695f1cc3fb7d5a02502d665506b4703a6a",
-      "released_sha256": "8cfa1354e9a0698a31cbf288becbe5695f1cc3fb7d5a02502d665506b4703a6a",
-      "modified": false
+      "released_sha256": "8a42ca6ddf4f073888b9a73c5f70af52d55d7400f9c9cd608391faa590384993",
+      "modified": true,
+      "release_worktree_sha256": "8cfa1354e9a0698a31cbf288becbe5695f1cc3fb7d5a02502d665506b4703a6a",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/patch_forecast_scores.csv",
       "original_sha256": "77971584d2d46595a453c3b48fc1cfddd9d8f716be44bbe01907cf6bc158d044",
-      "released_sha256": "77971584d2d46595a453c3b48fc1cfddd9d8f716be44bbe01907cf6bc158d044",
-      "modified": false
+      "released_sha256": "1de529dfea15a364fb5d3a01bb5d8cbe7c40485a30fc4106a386b938a50d2f92",
+      "modified": true,
+      "release_worktree_sha256": "77971584d2d46595a453c3b48fc1cfddd9d8f716be44bbe01907cf6bc158d044",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/risk_daily_all_models.csv",
       "original_sha256": "69a2791b66074e123e418caca1d4cc1fba788e7cab68e402fc1c15db63eb4b91",
-      "released_sha256": "69a2791b66074e123e418caca1d4cc1fba788e7cab68e402fc1c15db63eb4b91",
-      "modified": false
+      "released_sha256": "9d9ccecb185c9c62152612fd683e9a14ec2e0bca10e00e905568f666198821a8",
+      "modified": true,
+      "release_worktree_sha256": "69a2791b66074e123e418caca1d4cc1fba788e7cab68e402fc1c15db63eb4b91",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/risk_neutral_all_models.csv",
       "original_sha256": "84933b1803877751e38226c91a0a58a0400b5f816c2f0ad111a52715934b7fb2",
-      "released_sha256": "84933b1803877751e38226c91a0a58a0400b5f816c2f0ad111a52715934b7fb2",
-      "modified": false
+      "released_sha256": "f1a3a3d4cb04d35a69d0513cb53ba344ce0e7fec95e7a17486adb3f392749dd9",
+      "modified": true,
+      "release_worktree_sha256": "84933b1803877751e38226c91a0a58a0400b5f816c2f0ad111a52715934b7fb2",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/risk_response_all_models.csv",
       "original_sha256": "821053e049659fa68a682762987aeb931f2ff2372b2ccc134c3a7ae9a7781f32",
-      "released_sha256": "821053e049659fa68a682762987aeb931f2ff2372b2ccc134c3a7ae9a7781f32",
-      "modified": false
+      "released_sha256": "75f8c385b1158f4d4c3ba1f713ad1a2e372f8c91b75425b7956690b7fe9e799c",
+      "modified": true,
+      "release_worktree_sha256": "821053e049659fa68a682762987aeb931f2ff2372b2ccc134c3a7ae9a7781f32",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/risk_response_paired_changes.csv",
       "original_sha256": "81c91ea64badd2cf261d254ced31a4d45becc26b425227575f52d24e793db069",
-      "released_sha256": "81c91ea64badd2cf261d254ced31a4d45becc26b425227575f52d24e793db069",
-      "modified": false
+      "released_sha256": "536e78a32787e682e8b37ab9d0aafd7c3fe20c32feaba076980d6b0eb3470191",
+      "modified": true,
+      "release_worktree_sha256": "81c91ea64badd2cf261d254ced31a4d45becc26b425227575f52d24e793db069",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/accepted_v17/ablation_version_audit.csv",
       "original_sha256": "1728ddd2d86c56b7ec5d0acfe5d0d28e0eb375dfb8b4d23128d9cff517683a6b",
-      "released_sha256": "1728ddd2d86c56b7ec5d0acfe5d0d28e0eb375dfb8b4d23128d9cff517683a6b",
-      "modified": false
+      "released_sha256": "6afa6ad346677161018c7fe40f15f7f8ee8bf65b09551efbc62983d03f4a0d48",
+      "modified": true,
+      "release_worktree_sha256": "1728ddd2d86c56b7ec5d0acfe5d0d28e0eb375dfb8b4d23128d9cff517683a6b",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/accepted_v17/capacity_response_summary.csv",
       "original_sha256": "31a325c6407a75214f7065386efad1ca0254da75c1d846b4b2156a895b5945a3",
-      "released_sha256": "31a325c6407a75214f7065386efad1ca0254da75c1d846b4b2156a895b5945a3",
-      "modified": false
+      "released_sha256": "7132c492af4bdce4f225dd0237ca3101a79bc20ebb9d5f82584a0ec9058407dc",
+      "modified": true,
+      "release_worktree_sha256": "31a325c6407a75214f7065386efad1ca0254da75c1d846b4b2156a895b5945a3",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/accepted_v17/Fig8_FR_capacity_price_feedback.csv",
       "original_sha256": "777e9055cfba2e1071785b56ff3a33fc7c2fd81206e19f777c84fe8aafa55a26",
-      "released_sha256": "777e9055cfba2e1071785b56ff3a33fc7c2fd81206e19f777c84fe8aafa55a26",
-      "modified": false
+      "released_sha256": "4c0c11d02a262e0dd45c648fc0c0e0f7e371c3f2f84d4fe535cbd14247da2eae",
+      "modified": true,
+      "release_worktree_sha256": "777e9055cfba2e1071785b56ff3a33fc7c2fd81206e19f777c84fe8aafa55a26",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/accepted_v17/Fig9_ES_capacity_price_feedback.csv",
       "original_sha256": "a0a0a3542b671e0471c785d37c862a859b72e319104609d1b46d2a8d8887c902",
-      "released_sha256": "a0a0a3542b671e0471c785d37c862a859b72e319104609d1b46d2a8d8887c902",
-      "modified": false
+      "released_sha256": "a2d6d6db2e7453eab6a328f56e752b511327a2df9eb0a58ebcb401b7c05c91f4",
+      "modified": true,
+      "release_worktree_sha256": "a0a0a3542b671e0471c785d37c862a859b72e319104609d1b46d2a8d8887c902",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/accepted_v17/independent_annual_summary.csv",
       "original_sha256": "2fc44d9c11c3463f07743be5d1fba1126e0aab44ffda80d612b472fe7a4ea7bf",
-      "released_sha256": "2fc44d9c11c3463f07743be5d1fba1126e0aab44ffda80d612b472fe7a4ea7bf",
-      "modified": false
+      "released_sha256": "4b62ad354b14452ecfcf84305797b6e6790f5fd74ad0d6317dc8cc4fb36d0b23",
+      "modified": true,
+      "release_worktree_sha256": "2fc44d9c11c3463f07743be5d1fba1126e0aab44ffda80d612b472fe7a4ea7bf",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/accepted_v17/independent_monthly_fit.csv",
       "original_sha256": "1f6f8d02279012da50a685f489ed919b751b683de1a3481c470a131636241b6f",
-      "released_sha256": "1f6f8d02279012da50a685f489ed919b751b683de1a3481c470a131636241b6f",
-      "modified": false
+      "released_sha256": "1cbbda86e419454ebdb543fe5bad494b78537f702594ff673fab6bebf03129d7",
+      "modified": true,
+      "release_worktree_sha256": "1f6f8d02279012da50a685f489ed919b751b683de1a3481c470a131636241b6f",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/accepted_v17/independent_paired_policy_changes.csv",
       "original_sha256": "7c4a0d09be4d3cbdf1356c489bf227ebfd5bf5cc9942acf37850f70f93835286",
-      "released_sha256": "7c4a0d09be4d3cbdf1356c489bf227ebfd5bf5cc9942acf37850f70f93835286",
-      "modified": false
+      "released_sha256": "a71ea7ca46ef65ad3dcf66e5c4e8013dd9e06514b72b83cb763c06ac5f32a525",
+      "modified": true,
+      "release_worktree_sha256": "7c4a0d09be4d3cbdf1356c489bf227ebfd5bf5cc9942acf37850f70f93835286",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/accepted_v17/independent_validation_candidates.csv",
       "original_sha256": "e2e74d0313f16a71f1faab6155767a5d20276b216847b6c5f24fe592c8c260e2",
-      "released_sha256": "e2e74d0313f16a71f1faab6155767a5d20276b216847b6c5f24fe592c8c260e2",
-      "modified": false
+      "released_sha256": "b90b2ee96ce09b8bc72b12bfe268ab656218c2832214849a15a522746cf2b8da",
+      "modified": true,
+      "release_worktree_sha256": "e2e74d0313f16a71f1faab6155767a5d20276b216847b6c5f24fe592c8c260e2",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/accepted_v17/interval_diagnostics_annual.csv",
       "original_sha256": "dabcc079ce69f3b0379b36651c31c8fa0871330f0d953d57cb3e504de1515fb7",
-      "released_sha256": "dabcc079ce69f3b0379b36651c31c8fa0871330f0d953d57cb3e504de1515fb7",
-      "modified": false
+      "released_sha256": "26bdcccd4c9c4fd321c233313db40d082a6e2a83e1a658947ea66bdef11949d9",
+      "modified": true,
+      "release_worktree_sha256": "dabcc079ce69f3b0379b36651c31c8fa0871330f0d953d57cb3e504de1515fb7",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/accepted_v17/interval_diagnostics_monthly.csv",
       "original_sha256": "73afa12bf8399d116701a7a3ec49f7c0fa71cc158c9bb7a706f0cddf9b7b97e1",
-      "released_sha256": "73afa12bf8399d116701a7a3ec49f7c0fa71cc158c9bb7a706f0cddf9b7b97e1",
-      "modified": false
+      "released_sha256": "300d22efa43b24d4ec9a6cfcb31fb48c9ec521daaef060ebdcbe4ff69b3ff4b4",
+      "modified": true,
+      "release_worktree_sha256": "73afa12bf8399d116701a7a3ec49f7c0fa71cc158c9bb7a706f0cddf9b7b97e1",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/accepted_v17/matched_decision_annual.csv",
       "original_sha256": "71bb36a56613d1cb660740189691355c82198e41925a0efaaabff81020996fc2",
-      "released_sha256": "71bb36a56613d1cb660740189691355c82198e41925a0efaaabff81020996fc2",
-      "modified": false
+      "released_sha256": "131bfdd80bbcbd8368d9a6af7d7b38b7a78e00f21ce55848bf361da59bae830e",
+      "modified": true,
+      "release_worktree_sha256": "71bb36a56613d1cb660740189691355c82198e41925a0efaaabff81020996fc2",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/accepted_v17/matched_decision_paired_changes.csv",
       "original_sha256": "138a941be9e3895f38224faef7a5ecc36b80e794dacdaef135408aac1135625e",
-      "released_sha256": "138a941be9e3895f38224faef7a5ecc36b80e794dacdaef135408aac1135625e",
-      "modified": false
+      "released_sha256": "2a2943fc7877286106dddd7fc44559dcd14a7eb1c213f2b2400af92d9cdd30cf",
+      "modified": true,
+      "release_worktree_sha256": "138a941be9e3895f38224faef7a5ecc36b80e794dacdaef135408aac1135625e",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/accepted_v17/matched_forecast_annual.csv",
       "original_sha256": "6416645953d89b399118a5291558453d0acc5f31e04e88b527dd4225b575de84",
-      "released_sha256": "6416645953d89b399118a5291558453d0acc5f31e04e88b527dd4225b575de84",
-      "modified": false
+      "released_sha256": "a2b47fdb859bca9e5acc1e61747a23617f8911d64ebf3b2fea9ffb3108a9aba2",
+      "modified": true,
+      "release_worktree_sha256": "6416645953d89b399118a5291558453d0acc5f31e04e88b527dd4225b575de84",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/accepted_v17/matched_forecast_paired_changes.csv",
       "original_sha256": "d40803b4b6aab748fa9541b57905181df7afde12d0a398e6d55cc1d5f563b452",
-      "released_sha256": "d40803b4b6aab748fa9541b57905181df7afde12d0a398e6d55cc1d5f563b452",
-      "modified": false
+      "released_sha256": "243fb61add039921c5d59b873a9b3cc4456e0f94b6207749986a8bd5da8c6d20",
+      "modified": true,
+      "release_worktree_sha256": "d40803b4b6aab748fa9541b57905181df7afde12d0a398e6d55cc1d5f563b452",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/accepted_v17/matched_model_comparisons.csv",
       "original_sha256": "4b10bb0f90a8441094337f035bf777a42a2ff02faf150e480a636ecdfd68d358",
-      "released_sha256": "4b10bb0f90a8441094337f035bf777a42a2ff02faf150e480a636ecdfd68d358",
-      "modified": false
+      "released_sha256": "5124440724755e45adb7ae2e3969818c8d64c9e4ff208c98fa05e8c0ca6f7a2e",
+      "modified": true,
+      "release_worktree_sha256": "4b10bb0f90a8441094337f035bf777a42a2ff02faf150e480a636ecdfd68d358",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/accepted_v17/risk_response_all_models.csv",
       "original_sha256": "f1dc45ee07725d6bcd3417df00369e181b4d9c8a9a20b552b813e7b06fe5c220",
-      "released_sha256": "f1dc45ee07725d6bcd3417df00369e181b4d9c8a9a20b552b813e7b06fe5c220",
-      "modified": false
+      "released_sha256": "1d53bffa1285216039896f56af84ebb4b32af175bf72c7f6f0a34e74db6a5a68",
+      "modified": true,
+      "release_worktree_sha256": "f1dc45ee07725d6bcd3417df00369e181b4d9c8a9a20b552b813e7b06fe5c220",
+      "git_line_endings": "LF"
     },
     {
       "path": "reference/source-data/accepted_v17/risk_response_paired_changes.csv",
       "original_sha256": "26f29949a2f91aad01151f880ce29fe9dbe7f97be5ca00ceeca2b36ddfac47c5",
-      "released_sha256": "26f29949a2f91aad01151f880ce29fe9dbe7f97be5ca00ceeca2b36ddfac47c5",
-      "modified": false
+      "released_sha256": "1f9b9e3886d3b78118ada375cb2c0fae45686bdac3958174749ceeac21f1c1da",
+      "modified": true,
+      "release_worktree_sha256": "26f29949a2f91aad01151f880ce29fe9dbe7f97be5ca00ceeca2b36ddfac47c5",
+      "git_line_endings": "LF"
     },
     {
       "path": "experiments/DEC-06-joint-risk-feedback/protocol.md",

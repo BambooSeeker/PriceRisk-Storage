@@ -11,8 +11,8 @@ authors:
     given-names: Rongsen
   - family-names: Zhou
     given-names: Yue
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-08
 repository-code: "https://github.com/BambooSeeker/PriceRisk-Storage"
-url: "https://github.com/BambooSeeker/PriceRisk-Storage/releases/tag/v1.0.0"
+url: "https://github.com/BambooSeeker/PriceRisk-Storage/releases/tag/v1.0.1"
 license: MIT

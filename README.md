@@ -9,12 +9,12 @@ The study links probabilistic electricity price forecasts, cross-hour scenario d
 
 ## Obtain the release
 
-Code, environment specifications and the exhibit index are versioned in Git. Processed research inputs, forecasts, fitted models and detailed experiment outputs are distributed in the [v1.0.0 research release](https://github.com/BambooSeeker/PriceRisk-Storage/releases/tag/v1.0.0). The downloader verifies both the archive and each extracted file with SHA-256.
+Code, environment specifications and the exhibit index are versioned in Git. Processed research inputs, forecasts, fitted models and detailed experiment outputs are distributed in the [v1.0.1 research release](https://github.com/BambooSeeker/PriceRisk-Storage/releases/tag/v1.0.1). The research ZIP is supplied in nine numbered parts for reliable transfer. The downloader verifies each part, reconstructs the ZIP, then verifies the archive and each extracted file with SHA-256.
 
 ```bash
 git clone https://github.com/BambooSeeker/PriceRisk-Storage.git
 cd PriceRisk-Storage
-git checkout v1.0.0
+git checkout v1.0.1
 python -m venv .venv
 # Activate .venv with the command appropriate for your operating system.
 python -m pip install -r requirements-verify.txt
@@ -73,3 +73,5 @@ These stages use the released upstream inputs by default. A refitted forecasting
 Processed inputs are accompanied by `DATA_SOURCES.md` and `reference/data_dictionary.json`. ERA5, hydrology and nuclear availability enter the regional mechanism analysis as described in the article. Source-specific rights and attribution remain applicable to these data. Author-written software is MIT-licensed; upstream files and dependencies retain their original licences (`THIRD_PARTY_NOTICES.md`).
 
 The repository contains the research materials for a manuscript prepared for submission. Publication metadata and a DOI will be added when available. Use `CITATION.cff` to cite this release. Issues can be reported through the repository's issue tracker.
+
+Version 1.0.1 records Git-normalised line-ending hashes for source CSV files; archived research bytes and numerical results are unchanged.

@@ -1,4 +1,4 @@
-"""Download, checksum and safely extract the v1.0.0 research archive."""
+"""Download, checksum and safely extract the versioned research archive."""
 import argparse, hashlib, json, shutil, urllib.request, zipfile
 from pathlib import Path
 
@@ -19,8 +19,15 @@ def main():
         folder=ROOT/'downloads';folder.mkdir(exist_ok=True);p=folder/spec['filename']
         if not p.exists() or sha(p)!=spec['sha256']:
             tmp=p.with_suffix('.download')
-            req=urllib.request.Request(spec['url'],headers={'User-Agent':'PriceRisk-Storage/1.0.0'})
-            with urllib.request.urlopen(req,timeout=120) as r,tmp.open('wb') as out:shutil.copyfileobj(r,out,1024*1024)
+            with tmp.open('wb') as out:
+                for part in spec['parts']:
+                    local=folder/part['filename']
+                    if not local.exists() or sha(local)!=part['sha256']:
+                        req=urllib.request.Request(part['url'],headers={'User-Agent':'PriceRisk-Storage/1.0.1'})
+                        with urllib.request.urlopen(req,timeout=120) as response,local.open('wb') as stream:shutil.copyfileobj(response,stream,1024*1024)
+                    if sha(local)!=part['sha256']:raise ValueError('Part checksum mismatch: '+local.name)
+                    with local.open('rb') as stream:shutil.copyfileobj(stream,out,1024*1024)
+                    print('Verified '+local.name,flush=True)
             if sha(tmp)!=spec['sha256']:raise ValueError('Archive checksum mismatch')
             tmp.replace(p)
     if sha(p)!=spec['sha256']:raise ValueError('Archive checksum mismatch')
