@@ -1,6 +1,6 @@
 # PriceRisk-Storage
 
-Research code and data for **Aligning probabilistic electricity price forecasts with storage risk and market impact**.
+Research code and data for **Risk-aware battery storage trading with market impact: A probabilistic electricity price forecasting and optimisation framework**.
 
 Peng Hou · Jiawei Zhu · Rongsen Jin · Yue Zhou  
 Corresponding author: Jiawei Zhu, Zhejiang University of Technology, 221125320018@zjut.edu.cn.
