@@ -1,0 +1,28 @@
+Market,Configuration,CVaR weight,"Mean profit
+(EUR/day)","P5 profit
+(EUR/day)",Negative-profit days,"Throughput
+(MWh/day)"
+FR,Full graph forecaster,0,59.58,3.78,11,3.62
+FR,Full graph forecaster,0.25,60.25,5.97,5,3.50
+FR,Full graph forecaster,0.5,60.59,6.78,5,3.43
+FR,Full graph forecaster,1,60.44,7.26,3,3.33
+FR,Unrestricted variable attention,0,58.52,8.66,6,3.62
+FR,Unrestricted variable attention,0.25,59.03,10.97,5,3.48
+FR,Unrestricted variable attention,0.5,59.25,11.27,3,3.41
+FR,Unrestricted variable attention,1,59.18,11.60,2,3.32
+FR,Unweighted pinball,0,60.15,5.06,13,3.66
+FR,Unweighted pinball,0.25,60.05,6.17,12,3.61
+FR,Unweighted pinball,0.5,59.97,6.90,7,3.52
+FR,Unweighted pinball,1,59.76,8.69,6,3.42
+ES,Full graph forecaster,0,47.73,3.33,14,3.51
+ES,Full graph forecaster,0.25,48.40,3.54,12,3.37
+ES,Full graph forecaster,0.5,48.71,4.78,11,3.27
+ES,Full graph forecaster,1,48.75,4.68,10,3.14
+ES,Unrestricted variable attention,0,47.54,-2.27,21,3.66
+ES,Unrestricted variable attention,0.25,48.20,1.18,18,3.47
+ES,Unrestricted variable attention,0.5,48.42,1.81,16,3.34
+ES,Unrestricted variable attention,1,48.45,1.34,16,3.20
+ES,Unweighted pinball,0,50.99,3.56,14,3.37
+ES,Unweighted pinball,0.25,51.20,6.30,12,3.22
+ES,Unweighted pinball,0.5,51.19,5.62,11,3.14
+ES,Unweighted pinball,1,51.02,5.85,10,3.02

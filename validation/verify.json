@@ -1,0 +1,17 @@
+{
+  "files_verified": 1251,
+  "tables_checked": 20,
+  "numeric_cells_checked": 1364,
+  "realised_daily_rows": 14280,
+  "risk_comparisons": 40,
+  "joint_daily_rows": 17136,
+  "joint_groups": 48,
+  "interaction_contrasts": 16,
+  "max_physical_residual": 3.54159479520888e-10,
+  "dependence_daily_rows": 21420,
+  "dependence_comparisons": 60,
+  "shap_explanations_checked": 48,
+  "status": "passed",
+  "mode": "verify",
+  "elapsed_seconds": 1.764999999999418
+}

@@ -1,0 +1,10 @@
+# Separate GPU environment; use Python 3.12.
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.7.0+cu118
+chronos-forecasting==2.2.2
+transformers==4.51.3
+peft==0.15.2
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==22.0.0
+accelerate>=1,<2

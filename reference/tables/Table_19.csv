@@ -1,0 +1,16 @@
+Market,Policy,Mean profit,Mean profit,"Gross-revenue
+change","Throughput-cost
+saving","Impact-cost
+saving","Net-profit
+change"
+Market,Policy,Weight 0,Weight 0.5,"Gross-revenue
+change","Throughput-cost
+saving","Impact-cost
+saving","Net-profit
+change"
+FR,Price taking,80.56,90.26,-3.87,1.66,11.91,9.70
+FR,Linear PQC,94.65,96.31,-5.37,1.71,5.32,1.66
+FR,Nonlinear EPQC,93.28,95.46,-5.48,1.71,5.95,2.18
+ES,Price taking,52.76,67.05,-3.86,1.79,16.36,14.29
+ES,Linear PQC,75.14,76.20,-4.80,1.54,4.32,1.06
+ES,Nonlinear EPQC,74.01,75.37,-4.39,1.47,4.29,1.36

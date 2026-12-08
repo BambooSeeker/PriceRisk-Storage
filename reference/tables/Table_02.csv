@@ -1,0 +1,10 @@
+Element,Specification
+Markets and evaluation,France and Spain; local delivery days in 2023; 349 and 365 common decision days
+Forecast information,"168-h price history; day-ahead load, wind, solar, scheduled exchange, residual load and calendar variables"
+Forecast methods,TFT; PatchTST; iTransformer; Chronos-2 LoRA; Graph-TailSHAPformer
+Forecast target,"Local day-ahead price trajectory with 23, 24 or 25 delivery periods"
+Probabilistic output,"q10, q50 and q90; validation-month interval calibration"
+Price-taking storage,1 MW/1 MWh; 0.95 charge/discharge efficiency; 5 EUR/MWh throughput cost; terminal SOC fixed
+Price-maker portfolios,120 MW to 4 GW; one-hour energy capacity; 20 demand-error scenarios; linear PQC and nonlinear EPQC
+Joint risk-feedback,2 GW/2 GWh; 365 fixed-marginal price scenarios; risk weights 0 and 0.5; exclusive operating modes; two settlement responses
+Mechanism view,"Schreyer concurrent market and ERA5 variables; Linear SCM, GBT and Shapley Flow"

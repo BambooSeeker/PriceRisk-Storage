@@ -1,0 +1,440 @@
+{
+  "status": "passed",
+  "checkpoints": 72,
+  "atol": 0.001,
+  "max_abs_difference": 0.0001220703125,
+  "details": [
+    {
+      "market": "FR",
+      "month": "2023-01",
+      "variant": "full",
+      "max_abs_difference": 0.0001220703125
+    },
+    {
+      "market": "FR",
+      "month": "2023-01",
+      "variant": "without_graph",
+      "max_abs_difference": 9.1552734375e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-01",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 0.0001220703125
+    },
+    {
+      "market": "FR",
+      "month": "2023-02",
+      "variant": "full",
+      "max_abs_difference": 7.629394534092171e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-02",
+      "variant": "without_graph",
+      "max_abs_difference": 6.103515630684342e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-02",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 6.103515627842171e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-03",
+      "variant": "full",
+      "max_abs_difference": 9.1552734375e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-03",
+      "variant": "without_graph",
+      "max_abs_difference": 6.103515627842171e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-03",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 9.155273440342171e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-04",
+      "variant": "full",
+      "max_abs_difference": 6.866455078125e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-04",
+      "variant": "without_graph",
+      "max_abs_difference": 6.103515625e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-04",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 6.103515625e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-05",
+      "variant": "full",
+      "max_abs_difference": 7.62939453125e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-05",
+      "variant": "without_graph",
+      "max_abs_difference": 6.103515625355271e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-05",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 7.62939453125e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-06",
+      "variant": "full",
+      "max_abs_difference": 6.103515625e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-06",
+      "variant": "without_graph",
+      "max_abs_difference": 6.103515625e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-06",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 6.103515625e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-07",
+      "variant": "full",
+      "max_abs_difference": 9.1552734375e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-07",
+      "variant": "without_graph",
+      "max_abs_difference": 9.1552734375e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-07",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 9.918212890630551e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-08",
+      "variant": "full",
+      "max_abs_difference": 6.103515625e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-08",
+      "variant": "without_graph",
+      "max_abs_difference": 6.103515625e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-08",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 6.103515625e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-09",
+      "variant": "full",
+      "max_abs_difference": 5.340576171875e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-09",
+      "variant": "without_graph",
+      "max_abs_difference": 5.340576171875e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-09",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 6.103515625e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-10",
+      "variant": "full",
+      "max_abs_difference": 6.103515625e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-10",
+      "variant": "without_graph",
+      "max_abs_difference": 6.866455078125e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-10",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 7.62939453125e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-11",
+      "variant": "full",
+      "max_abs_difference": 6.103515626421085e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-11",
+      "variant": "without_graph",
+      "max_abs_difference": 6.103515625e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-11",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 9.155273440342171e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-12",
+      "variant": "full",
+      "max_abs_difference": 7.62939453125e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-12",
+      "variant": "without_graph",
+      "max_abs_difference": 7.62939453125e-05
+    },
+    {
+      "market": "FR",
+      "month": "2023-12",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 7.62939453125e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-01",
+      "variant": "full",
+      "max_abs_difference": 5.340576171875e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-01",
+      "variant": "without_graph",
+      "max_abs_difference": 8.392333984552636e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-01",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 5.340576171875e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-02",
+      "variant": "full",
+      "max_abs_difference": 6.103515630684342e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-02",
+      "variant": "without_graph",
+      "max_abs_difference": 6.103515625e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-02",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 6.103515625e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-03",
+      "variant": "full",
+      "max_abs_difference": 7.62939453125e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-03",
+      "variant": "without_graph",
+      "max_abs_difference": 7.62939453125e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-03",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 7.62939453125e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-04",
+      "variant": "full",
+      "max_abs_difference": 6.103515625e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-04",
+      "variant": "without_graph",
+      "max_abs_difference": 9.1552734375e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-04",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 9.1552734375e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-05",
+      "variant": "full",
+      "max_abs_difference": 4.57763671875e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-05",
+      "variant": "without_graph",
+      "max_abs_difference": 5.340576171875e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-05",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 6.4849853515625e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-06",
+      "variant": "full",
+      "max_abs_difference": 6.103515625e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-06",
+      "variant": "without_graph",
+      "max_abs_difference": 4.57763671875e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-06",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 4.57763671875e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-07",
+      "variant": "full",
+      "max_abs_difference": 3.814697265625e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-07",
+      "variant": "without_graph",
+      "max_abs_difference": 4.57763671875e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-07",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 4.57763671875e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-08",
+      "variant": "full",
+      "max_abs_difference": 3.8146972659802714e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-08",
+      "variant": "without_graph",
+      "max_abs_difference": 3.8146972670460855e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-08",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 4.577636718755551e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-09",
+      "variant": "full",
+      "max_abs_difference": 6.103515625e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-09",
+      "variant": "without_graph",
+      "max_abs_difference": 4.57763671875e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-09",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 6.103515625e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-10",
+      "variant": "full",
+      "max_abs_difference": 6.103515625e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-10",
+      "variant": "without_graph",
+      "max_abs_difference": 4.57763671875e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-10",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 4.57763671875e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-11",
+      "variant": "full",
+      "max_abs_difference": 6.103515625177636e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-11",
+      "variant": "without_graph",
+      "max_abs_difference": 4.5776367191052714e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-11",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 7.2479248046875e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-12",
+      "variant": "full",
+      "max_abs_difference": 4.57763671875e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-12",
+      "variant": "without_graph",
+      "max_abs_difference": 4.5776367191052714e-05
+    },
+    {
+      "market": "ES",
+      "month": "2023-12",
+      "variant": "without_tail_weighting",
+      "max_abs_difference": 5.340576171875e-05
+    }
+  ]
+}

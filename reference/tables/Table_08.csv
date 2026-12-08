@@ -1,0 +1,10 @@
+Market,Component configuration,"MAE
+(EUR/MWh)","Pinball loss
+(EUR/MWh)","Interval score
+(EUR/MWh)"
+FR,Full graph forecaster,17.31,5.55,80.10
+FR,Unrestricted variable attention,17.43,5.60,80.80
+FR,Unweighted pinball,16.11,5.22,76.19
+ES,Full graph forecaster,15.34,4.95,71.65
+ES,Unrestricted variable attention,15.23,4.95,72.41
+ES,Unweighted pinball,14.19,4.59,66.86

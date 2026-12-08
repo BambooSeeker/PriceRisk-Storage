@@ -1,0 +1,18 @@
+Market,Configuration,CVaR weight,Mean-profit change (EUR/day),Mean-profit change (EUR/day),P5 change (EUR/day),P5 change (EUR/day)
+Market,Configuration,CVaR weight,Estimate,95% CI,Estimate,95% CI
+FR,Unrestricted variable attention,0,-1.06,"[-3.00, 0.85]",4.88,"[-1.96, 9.82]"
+FR,Unrestricted variable attention,0.25,-1.23,"[-2.92, 0.44]",5.01,"[2.36, 8.74]"
+FR,Unrestricted variable attention,0.5,-1.34,"[-2.74, 0.05]",4.49,"[1.07, 7.55]"
+FR,Unrestricted variable attention,1,-1.26,"[-2.44, -0.04]",4.34,"[0.43, 6.23]"
+FR,Unweighted pinball,0,0.56,"[-1.67, 2.84]",1.27,"[-6.79, 6.82]"
+FR,Unweighted pinball,0.25,-0.20,"[-2.08, 1.70]",0.21,"[-6.67, 6.75]"
+FR,Unweighted pinball,0.5,-0.62,"[-2.40, 1.13]",0.13,"[-4.38, 4.40]"
+FR,Unweighted pinball,1,-0.68,"[-2.44, 0.91]",1.42,"[-2.92, 5.18]"
+ES,Unrestricted variable attention,0,-0.19,"[-1.78, 1.30]",-5.61,"[-10.38, 0.36]"
+ES,Unrestricted variable attention,0.25,-0.20,"[-1.60, 1.13]",-2.36,"[-9.05, 1.23]"
+ES,Unrestricted variable attention,0.5,-0.29,"[-1.54, 0.94]",-2.97,"[-7.52, 1.04]"
+ES,Unrestricted variable attention,1,-0.29,"[-1.41, 0.82]",-3.35,"[-8.24, 0.28]"
+ES,Unweighted pinball,0,3.26,"[1.09, 5.63]",0.23,"[-3.21, 3.93]"
+ES,Unweighted pinball,0.25,2.80,"[1.03, 4.76]",2.77,"[-2.57, 5.46]"
+ES,Unweighted pinball,0.5,2.48,"[0.89, 4.19]",0.84,"[-3.03, 4.81]"
+ES,Unweighted pinball,1,2.27,"[0.92, 3.70]",1.17,"[-3.29, 4.42]"

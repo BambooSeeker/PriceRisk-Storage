@@ -1,0 +1,6 @@
+Market,Configuration,MAE change,MAE change,Pinball change,Pinball change,Interval-score change,Interval-score change
+Market,Configuration,螖,95% CI,螖,95% CI,螖,95% CI
+FR,Unrestricted variable attention,0.116,"[-0.28, 0.52]",0.043,"[-0.08, 0.17]",0.698,"[-1.01, 2.57]"
+FR,Unweighted pinball,-1.202,"[-1.91, -0.50]",-0.331,"[-0.53, -0.12]",-3.908,"[-6.95, -0.46]"
+ES,Unrestricted variable attention,-0.116,"[-0.81, 0.56]",0.006,"[-0.21, 0.22]",0.764,"[-2.30, 4.02]"
+ES,Unweighted pinball,-1.149,"[-1.80, -0.48]",-0.351,"[-0.55, -0.15]",-4.791,"[-7.67, -1.78]"

@@ -1,0 +1,15 @@
+Market,Forecast method,"Mean profit
+(EUR/day)","P5 profit
+(EUR/day)","Regret
+(EUR/day)","Negative-profit
+days"
+FR,Chronos-2 LoRA,66.84,14.20,11.78,3
+FR,TFT,64.94,10.20,13.68,7
+FR,PatchTST,64.77,10.31,13.85,6
+FR,iTransformer,62.48,9.15,16.14,7
+FR,Graph-TailSHAPformer,60.95,7.36,17.68,10
+ES,Chronos-2 LoRA,53.41,6.75,9.60,9
+ES,TFT,52.69,8.37,10.32,8
+ES,PatchTST,51.99,5.68,11.02,12
+ES,iTransformer,52.43,6.76,10.58,8
+ES,Graph-TailSHAPformer,50.08,5.57,12.93,15

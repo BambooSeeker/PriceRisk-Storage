@@ -1,0 +1,46 @@
+Market,Forecast method,"CVaR
+weight","Mean profit
+(EUR/day)","P5 profit
+(EUR/day)","Negative-profit
+days","Throughput
+(MWh/day)"
+FR,TFT,0,64.94,10.20,7,3.41
+FR,TFT,0.25,64.56,10.09,7,3.31
+FR,TFT,0.5,64.16,11.33,4,3.25
+FR,TFT,1,63.19,11.66,4,3.18
+FR,PatchTST,0,64.77,10.31,6,3.45
+FR,PatchTST,0.25,64.47,11.06,5,3.36
+FR,PatchTST,0.5,64.35,12.17,4,3.31
+FR,PatchTST,1,63.97,12.94,4,3.23
+FR,iTransformer,0,62.48,9.15,7,3.30
+FR,iTransformer,0.25,62.01,9.71,6,3.18
+FR,iTransformer,0.5,61.39,9.87,5,3.09
+FR,iTransformer,1,60.22,8.84,3,2.97
+FR,Chronos-2 LoRA,0,66.84,14.20,3,3.34
+FR,Chronos-2 LoRA,0.25,66.27,13.79,2,3.23
+FR,Chronos-2 LoRA,0.5,65.81,14.32,3,3.17
+FR,Chronos-2 LoRA,1,64.79,12.20,3,3.09
+FR,Graph-TailSHAPformer,0,60.95,7.36,10,3.53
+FR,Graph-TailSHAPformer,0.25,61.20,9.44,7,3.43
+FR,Graph-TailSHAPformer,0.5,60.86,9.77,6,3.38
+FR,Graph-TailSHAPformer,1,60.25,10.02,6,3.31
+ES,TFT,0,52.69,8.37,8,3.10
+ES,TFT,0.25,52.77,9.14,6,2.99
+ES,TFT,0.5,52.40,8.79,6,2.92
+ES,TFT,1,51.67,9.55,5,2.81
+ES,PatchTST,0,51.99,5.68,12,3.29
+ES,PatchTST,0.25,52.07,7.33,12,3.12
+ES,PatchTST,0.5,51.57,4.13,10,3.02
+ES,PatchTST,1,50.93,0.00,9,2.92
+ES,iTransformer,0,52.43,6.76,8,3.06
+ES,iTransformer,0.25,51.39,6.92,7,2.88
+ES,iTransformer,0.5,50.70,7.02,5,2.79
+ES,iTransformer,1,49.10,3.73,4,2.65
+ES,Chronos-2 LoRA,0,53.41,6.75,9,3.02
+ES,Chronos-2 LoRA,0.25,52.83,7.29,9,2.95
+ES,Chronos-2 LoRA,0.5,52.30,5.05,8,2.86
+ES,Chronos-2 LoRA,1,51.34,3.69,7,2.77
+ES,Graph-TailSHAPformer,0,50.08,5.57,15,3.50
+ES,Graph-TailSHAPformer,0.25,50.55,6.61,13,3.35
+ES,Graph-TailSHAPformer,0.5,50.58,8.37,13,3.25
+ES,Graph-TailSHAPformer,1,50.36,8.38,12,3.13

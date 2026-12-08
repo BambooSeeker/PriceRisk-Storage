@@ -1,0 +1,15 @@
+Market,"Portfolio
+(GW)","Baseline outside
+(%)","Post-injection outside
+(all hours, %)","Post-injection outside
+(active hours, %)"
+FR,0.12,10.95,10.95,9.44
+FR,1,10.95,10.93,8.35
+FR,1.5,10.95,10.93,8.17
+FR,2,10.95,10.94,7.98
+FR,4,10.95,11.02,7.97
+ES,0.12,7.37,7.36,6.97
+ES,1,7.37,7.09,5.48
+ES,1.5,7.37,7.10,5.83
+ES,2,7.37,7.09,6.26
+ES,4,7.37,7.02,6.50

@@ -1,0 +1,35 @@
+Market,Forecast source,Dependence,"Energy
+Score","Variogram
+Score","Mean profit
+(EUR/day)","P5 profit
+(EUR/day)"
+FR,Chronos-2 LoRA,Independent,12.981,3.586,62.67,7.60
+FR,Chronos-2 LoRA,Historical,12.690,2.319,65.78,12.83
+FR,Chronos-2 LoRA,Residual,12.593,2.284,65.80,13.25
+FR,Chronos-2 LoRA,Energy-score selection,12.595,2.298,65.72,13.25
+FR,Chronos-2 LoRA,Profit CRPS selection,12.733,2.806,64.60,9.56
+FR,TFT,Independent,13.339,3.906,61.25,10.57
+FR,TFT,Historical,13.131,2.617,64.10,9.52
+FR,TFT,Residual,13.037,2.618,63.73,10.98
+FR,TFT,Energy-score selection,13.038,2.629,63.64,10.98
+FR,TFT,Profit CRPS selection,13.110,2.978,62.92,11.37
+FR,Graph-TailSHAPformer,Independent,15.138,4.317,60.16,9.31
+FR,Graph-TailSHAPformer,Historical,14.813,2.893,60.39,8.07
+FR,Graph-TailSHAPformer,Residual,14.742,2.995,60.61,6.20
+FR,Graph-TailSHAPformer,Energy-score selection,14.743,3.056,60.88,7.30
+FR,Graph-TailSHAPformer,Profit CRPS selection,14.952,3.725,60.23,6.96
+ES,Chronos-2 LoRA,Independent,11.746,3.899,49.44,3.05
+ES,Chronos-2 LoRA,Historical,11.515,2.407,52.38,4.24
+ES,Chronos-2 LoRA,Residual,11.427,2.401,51.76,3.93
+ES,Chronos-2 LoRA,Energy-score selection,11.428,2.424,51.80,3.93
+ES,Chronos-2 LoRA,Profit CRPS selection,11.551,2.991,50.87,2.93
+ES,TFT,Independent,12.326,4.770,50.01,8.74
+ES,TFT,Historical,12.063,2.796,52.49,8.91
+ES,TFT,Residual,12.006,2.825,52.08,8.36
+ES,TFT,Energy-score selection,12.034,3.004,51.96,8.36
+ES,TFT,Profit CRPS selection,12.131,3.719,51.28,7.99
+ES,Graph-TailSHAPformer,Independent,13.388,4.691,48.80,7.20
+ES,Graph-TailSHAPformer,Historical,13.134,3.062,48.83,5.42
+ES,Graph-TailSHAPformer,Residual,13.065,3.144,48.06,3.93
+ES,Graph-TailSHAPformer,Energy-score selection,13.072,3.283,48.37,5.24
+ES,Graph-TailSHAPformer,Profit CRPS selection,13.234,3.996,48.63,6.02

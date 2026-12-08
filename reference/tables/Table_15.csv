@@ -1,0 +1,35 @@
+Market,"Capacity
+(GW)",Schedule,"Mean profit
+(kEUR/day)","P5 profit
+(kEUR/day)","Negative-profit
+days",Demand outside GBT training range (%)
+FR,0.12,Price taking,7.82,1.53,4,2.20
+FR,0.12,Linear PQC,7.56,1.41,2,2.20
+FR,0.12,Nonlinear EPQC,7.56,1.41,2,2.20
+FR,1,Price taking,53.62,-0.90,24,2.17
+FR,1,Linear PQC,54.37,2.55,14,2.20
+FR,1,Nonlinear EPQC,54.31,2.76,12,2.20
+FR,1.5,Price taking,70.57,-14.61,30,2.15
+FR,1.5,Linear PQC,75.70,-1.94,20,2.17
+FR,1.5,Nonlinear EPQC,75.69,-1.92,21,2.17
+FR,2,Price taking,82.41,-29.37,43,2.11
+FR,2,Linear PQC,94.30,-6.67,25,2.15
+FR,2,Nonlinear EPQC,93.93,-6.31,25,2.16
+FR,4,Price taking,64.95,-178.89,124,2.11
+FR,4,Linear PQC,146.83,-52.66,41,2.09
+FR,4,Nonlinear EPQC,144.02,-44.81,43,2.08
+ES,0.12,Price taking,6.26,0.61,14,0.40
+ES,0.12,Linear PQC,5.66,-0.31,24,0.41
+ES,0.12,Nonlinear EPQC,5.66,-0.31,24,0.41
+ES,1,Price taking,41.09,-7.29,30,0.34
+ES,1,Linear PQC,40.42,-5.71,30,0.37
+ES,1,Nonlinear EPQC,40.38,-6.02,30,0.37
+ES,1.5,Price taking,51.59,-20.44,45,0.33
+ES,1.5,Linear PQC,56.48,-8.92,30,0.35
+ES,1.5,Nonlinear EPQC,56.39,-8.98,31,0.35
+ES,2,Price taking,55.74,-39.98,75,0.33
+ES,2,Linear PQC,70.65,-13.54,36,0.34
+ES,2,Nonlinear EPQC,70.60,-14.08,34,0.34
+ES,4,Price taking,3.07,-261.61,191,0.30
+ES,4,Linear PQC,112.56,-39.91,57,0.27
+ES,4,Nonlinear EPQC,111.50,-37.85,59,0.27

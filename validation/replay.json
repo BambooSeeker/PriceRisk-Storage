@@ -1,0 +1,8 @@
+{
+  "models_replayed": 24,
+  "hourly_responses": 17135,
+  "max_abs_difference": 7.105427357601002e-15,
+  "status": "passed",
+  "mode": "replay",
+  "elapsed_seconds": 3.014999999999418
+}

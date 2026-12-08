@@ -1,0 +1,68 @@
+[
+  {
+    "figure": 2,
+    "path": "figures/Fig_02.png",
+    "sha256": "954914d54959db47cf01b225e8338c601f54d9308858b6b09ca08771f85d67ac",
+    "kind": "embedded manuscript artwork"
+  },
+  {
+    "figure": 3,
+    "path": "figures/Fig_03.png",
+    "sha256": "3172ca2d9a2969caf5f76b331122231322abca7e3a353b4ca077a76dbe469069",
+    "kind": "embedded manuscript artwork"
+  },
+  {
+    "figure": 4,
+    "path": "figures/Fig_04.png",
+    "sha256": "c848d507a36c5f37a666bbafe5248ec0e45de6dea3829beb08001fb2953f31c4",
+    "kind": "embedded manuscript artwork"
+  },
+  {
+    "figure": 5,
+    "path": "figures/Fig_05.png",
+    "sha256": "2219aaaf0b2daff24c2d0b578098de8ec50e03eaa49dbc09076b37c673055de6",
+    "kind": "embedded manuscript artwork"
+  },
+  {
+    "figure": 6,
+    "path": "figures/Fig_06.png",
+    "sha256": "d7200c8a4ef847ac135280b5900c397b7edf0cf5db61d1c5ea66c60adf7634f3",
+    "kind": "embedded manuscript artwork"
+  },
+  {
+    "figure": 7,
+    "path": "figures/Fig_07.png",
+    "sha256": "2c3663d52b4849888caed234b000f2d0b93fd3c5d7ed9f1574da0b44bb79927e",
+    "kind": "embedded manuscript artwork"
+  },
+  {
+    "figure": 8,
+    "path": "figures/Fig_08.png",
+    "sha256": "e75d8923fdd0121a01c49c9150eabd35b98fbcf2fc325fcf66945a35a4a16dbd",
+    "kind": "embedded manuscript artwork"
+  },
+  {
+    "figure": 9,
+    "path": "figures/Fig_09.png",
+    "sha256": "e119c7e252bf549660344ce29a159b60a4e1c826f80f6c35efa23e7327ed0970",
+    "kind": "embedded manuscript artwork"
+  },
+  {
+    "figure": 10,
+    "path": "figures/Fig_10.png",
+    "sha256": "158678eb8d01cd9598a8f71f2ebfc4141f895a8317c23f469fc42b64d78e3a4f",
+    "kind": "embedded manuscript artwork"
+  },
+  {
+    "figure": 11,
+    "path": "figures/Fig_11.png",
+    "sha256": "ecdf7422c9c6221cc752650e132ce8d2c6d5f2965ca1175afe3a914b83405b82",
+    "kind": "embedded manuscript artwork"
+  },
+  {
+    "figure": 12,
+    "path": "figures/Fig_12.png",
+    "sha256": "650f4bdb9493cdbd8ba6ee9977b7f392fc004476eda86bbf97d9198072235ae9",
+    "kind": "embedded manuscript artwork"
+  }
+]

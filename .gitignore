@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.DS_Store
+data/
+experiments/*/results/
+reproduced/
+downloads/
+*.zip
+*.part[0-9]*
+*.pt
+*.joblib
+*.safetensors

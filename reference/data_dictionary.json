@@ -1,0 +1,530 @@
+{
+  "data/processed/entsoe_market_hourly_panel.parquet": {
+    "rows": 216866,
+    "columns": {
+      "timestamp_utc": {
+        "dtype": "datetime64[us, UTC]",
+        "missing": 0
+      },
+      "zone": {
+        "dtype": "str",
+        "missing": 0
+      },
+      "consumption_B04_mw": {
+        "dtype": "float64",
+        "missing": 207804
+      },
+      "consumption_B05_mw": {
+        "dtype": "float64",
+        "missing": 205375
+      },
+      "consumption_B06_mw": {
+        "dtype": "float64",
+        "missing": 200871
+      },
+      "consumption_B10_mw": {
+        "dtype": "float64",
+        "missing": 56708
+      },
+      "consumption_B12_mw": {
+        "dtype": "float64",
+        "missing": 216581
+      },
+      "consumption_B14_mw": {
+        "dtype": "float64",
+        "missing": 216235
+      },
+      "consumption_B15_mw": {
+        "dtype": "float64",
+        "missing": 216865
+      },
+      "consumption_B16_mw": {
+        "dtype": "float64",
+        "missing": 216808
+      },
+      "consumption_B18_mw": {
+        "dtype": "float64",
+        "missing": 216678
+      },
+      "consumption_B19_mw": {
+        "dtype": "float64",
+        "missing": 216797
+      },
+      "consumption_B25_mw": {
+        "dtype": "float64",
+        "missing": 206476
+      },
+      "generation_B01_mw": {
+        "dtype": "float64",
+        "missing": 22043
+      },
+      "generation_B02_mw": {
+        "dtype": "float64",
+        "missing": 143141
+      },
+      "generation_B03_mw": {
+        "dtype": "float64",
+        "missing": 179736
+      },
+      "generation_B04_mw": {
+        "dtype": "float64",
+        "missing": 1253
+      },
+      "generation_B05_mw": {
+        "dtype": "float64",
+        "missing": 67766
+      },
+      "generation_B06_mw": {
+        "dtype": "float64",
+        "missing": 86234
+      },
+      "generation_B07_mw": {
+        "dtype": "float64",
+        "missing": 216742
+      },
+      "generation_B08_mw": {
+        "dtype": "float64",
+        "missing": 216742
+      },
+      "generation_B09_mw": {
+        "dtype": "float64",
+        "missing": 149542
+      },
+      "generation_B10_mw": {
+        "dtype": "float64",
+        "missing": 74548
+      },
+      "generation_B11_mw": {
+        "dtype": "float64",
+        "missing": 1087
+      },
+      "generation_B12_mw": {
+        "dtype": "float64",
+        "missing": 448
+      },
+      "generation_B13_mw": {
+        "dtype": "float64",
+        "missing": 216742
+      },
+      "generation_B14_mw": {
+        "dtype": "float64",
+        "missing": 47428
+      },
+      "generation_B15_mw": {
+        "dtype": "float64",
+        "missing": 94127
+      },
+      "generation_B16_mw": {
+        "dtype": "float64",
+        "missing": 39024
+      },
+      "generation_B17_mw": {
+        "dtype": "float64",
+        "missing": 21775
+      },
+      "generation_B18_mw": {
+        "dtype": "float64",
+        "missing": 123029
+      },
+      "generation_B19_mw": {
+        "dtype": "float64",
+        "missing": 251
+      },
+      "generation_B20_mw": {
+        "dtype": "float64",
+        "missing": 126353
+      },
+      "generation_B25_mw": {
+        "dtype": "float64",
+        "missing": 205709
+      },
+      "load_actual_mw": {
+        "dtype": "float64",
+        "missing": 286
+      },
+      "load_forecast_mw": {
+        "dtype": "float64",
+        "missing": 1345
+      },
+      "price_da_eur_mwh": {
+        "dtype": "float64",
+        "missing": 4200
+      }
+    },
+    "sha256": "b84042b0dd38da76846a51ceffb1a7ec926e965ed8de8e3f65cb52c0ea118fb0"
+  },
+  "data/processed/rep_04/author_calendar_hourly.parquet": {
+    "rows": 52584,
+    "columns": {
+      "isworkingday_FR": {
+        "dtype": "bool",
+        "missing": 0
+      },
+      "isworkingday_ES": {
+        "dtype": "bool",
+        "missing": 0
+      },
+      "year": {
+        "dtype": "int32",
+        "missing": 0
+      },
+      "hour_sin": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "hour_cos": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "day_of_year_sin": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "day_of_year_cos": {
+        "dtype": "float64",
+        "missing": 0
+      }
+    },
+    "sha256": "7e26e97168b4d0e85e54ffc75246c3b1184707fd7f7c060a3bfc91c526b7486d"
+  },
+  "data/processed/rep_04/core_forecast_decision_panel.parquet": {
+    "rows": 52584,
+    "columns": {
+      "timestamp_utc": {
+        "dtype": "datetime64[us, UTC]",
+        "missing": 0
+      },
+      "market_scope": {
+        "dtype": "str",
+        "missing": 0
+      },
+      "price_da_FR": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "price_da_ES": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "load_da_FR": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "load_da_ES": {
+        "dtype": "float64",
+        "missing": 1
+      },
+      "solar_da_FR": {
+        "dtype": "float64",
+        "missing": 398
+      },
+      "solar_da_ES": {
+        "dtype": "float64",
+        "missing": 1
+      },
+      "wind_da_FR": {
+        "dtype": "float64",
+        "missing": 352
+      },
+      "wind_da_ES": {
+        "dtype": "float64",
+        "missing": 25
+      },
+      "rl_BE": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "rl_PT": {
+        "dtype": "float64",
+        "missing": 2906
+      },
+      "rl_DE_LU": {
+        "dtype": "float64",
+        "missing": 1106
+      },
+      "rl_IT_NORD": {
+        "dtype": "float64",
+        "missing": 121
+      },
+      "net_export_FR": {
+        "dtype": "float64",
+        "missing": 286
+      },
+      "net_export_ES": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "isworkingday_FR": {
+        "dtype": "bool",
+        "missing": 0
+      },
+      "isworkingday_ES": {
+        "dtype": "bool",
+        "missing": 0
+      },
+      "year": {
+        "dtype": "int32",
+        "missing": 0
+      },
+      "hour_sin": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "hour_cos": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "day_of_year_sin": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "day_of_year_cos": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "residual_load_forecast_FR": {
+        "dtype": "float64",
+        "missing": 507
+      },
+      "core_complete_FR": {
+        "dtype": "bool",
+        "missing": 0
+      },
+      "residual_load_forecast_ES": {
+        "dtype": "float64",
+        "missing": 25
+      },
+      "core_complete_ES": {
+        "dtype": "bool",
+        "missing": 0
+      }
+    },
+    "sha256": "6294e479fce8d7100392032517e65f3e8fe6eb89651ec9a8c0f0929a3a90ce22"
+  },
+  "data/processed/rep_04/entsoe_day_ahead_forecasts.parquet": {
+    "rows": 52584,
+    "columns": {
+      "rl_BE": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "rl_FR": {
+        "dtype": "float64",
+        "missing": 243
+      },
+      "rl_PT": {
+        "dtype": "float64",
+        "missing": 2906
+      },
+      "rl_ES": {
+        "dtype": "float64",
+        "missing": 1
+      },
+      "rl_DE_LU": {
+        "dtype": "float64",
+        "missing": 1106
+      },
+      "rl_IT_NORD": {
+        "dtype": "float64",
+        "missing": 121
+      },
+      "load_da_FR": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "solar_da_FR": {
+        "dtype": "float64",
+        "missing": 398
+      },
+      "wind_da_FR": {
+        "dtype": "float64",
+        "missing": 352
+      },
+      "load_da_ES": {
+        "dtype": "float64",
+        "missing": 1
+      },
+      "solar_da_ES": {
+        "dtype": "float64",
+        "missing": 1
+      },
+      "wind_da_ES": {
+        "dtype": "float64",
+        "missing": 25
+      }
+    },
+    "sha256": "32aa41e227fe9e20f7fe2c4b0db12d7eff746f17be06fcdd8a8fb02bf9eef91d"
+  },
+  "data/processed/rep_04/entsoe_hydro_storage_hourly.parquet": {
+    "rows": 52584,
+    "columns": {
+      "filling_rate_FR": {
+        "dtype": "float64",
+        "missing": 336
+      },
+      "filling_rate_ES": {
+        "dtype": "float64",
+        "missing": 0
+      }
+    },
+    "sha256": "8c8bb76dda578612e3e895341ec976421056b23d4bfb8b57a945e63614394b09"
+  },
+  "data/processed/rep_04/entsoe_market_features.parquet": {
+    "rows": 52584,
+    "columns": {
+      "price_da_FR": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "price_da_ES": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "run_off_gen_FR": {
+        "dtype": "float64",
+        "missing": 9
+      },
+      "run_off_gen_ES": {
+        "dtype": "float64",
+        "missing": 7
+      },
+      "hydro_reservoir_gen_FR": {
+        "dtype": "float64",
+        "missing": 207
+      },
+      "hydro_reservoir_gen_ES": {
+        "dtype": "float64",
+        "missing": 7
+      }
+    },
+    "sha256": "ee2979a28763f49a1801cc43078dbff715148afe8b97d4bbfa1d7122d74268df"
+  },
+  "data/processed/rep_04/entsoe_scheduled_net_exports.parquet": {
+    "rows": 52584,
+    "columns": {
+      "net_export_FR": {
+        "dtype": "float64",
+        "missing": 286
+      },
+      "net_export_ES": {
+        "dtype": "float64",
+        "missing": 0
+      }
+    },
+    "sha256": "c9270334b686b4bae7b55595556044ec11045359ef992d970c279f204cb05e44"
+  },
+  "data/processed/rep_04/era5_author_box_hourly.parquet": {
+    "rows": 52584,
+    "columns": {
+      "air_temp_era5_FR": {
+        "dtype": "float32",
+        "missing": 0
+      },
+      "wind_u_100m_FR": {
+        "dtype": "float32",
+        "missing": 0
+      },
+      "wind_v_100m_FR": {
+        "dtype": "float32",
+        "missing": 0
+      },
+      "ssrd_FR": {
+        "dtype": "float32",
+        "missing": 0
+      },
+      "wind_speed_100m_FR": {
+        "dtype": "float32",
+        "missing": 0
+      },
+      "air_temp_era5_ES": {
+        "dtype": "float32",
+        "missing": 0
+      },
+      "wind_u_100m_ES": {
+        "dtype": "float32",
+        "missing": 0
+      },
+      "wind_v_100m_ES": {
+        "dtype": "float32",
+        "missing": 0
+      },
+      "ssrd_ES": {
+        "dtype": "float32",
+        "missing": 0
+      },
+      "wind_speed_100m_ES": {
+        "dtype": "float32",
+        "missing": 0
+      }
+    },
+    "sha256": "58060e86b6d0563f668d5f51db2f396402dc972d5346433386598a5fa1d1eb05"
+  },
+  "data/processed/rep_04/hubeau_river_hourly.parquet": {
+    "rows": 52584,
+    "columns": {
+      "river_temp_FR": {
+        "dtype": "float64",
+        "missing": 12
+      },
+      "river_flow_mean_FR": {
+        "dtype": "float64",
+        "missing": 0
+      }
+    },
+    "sha256": "c769111b136edfe3728cc92bc74594959814649d890b549c8b11785576d6b02f"
+  },
+  "data/processed/rep_04/mibgas_features.parquet": {
+    "rows": 52584,
+    "columns": {
+      "gas_price_MIBGAS": {
+        "dtype": "float64",
+        "missing": 96
+      },
+      "gas_price_ES": {
+        "dtype": "float64",
+        "missing": 96
+      }
+    },
+    "sha256": "b82f707a1d4649f1d848d7948a4d27c2bac16eb0e0b7bacba6c7f653d0f43b02"
+  },
+  "data/processed/rep_04/rte_nuclear_availability_fr.parquet": {
+    "rows": 52584,
+    "columns": {
+      "nuclear_unavail": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "nuclear_unavail_unplanned": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "nuclear_cap": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "nuclear_avail": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "nuclear_avail_unplanned": {
+        "dtype": "float64",
+        "missing": 0
+      }
+    },
+    "sha256": "4e1df88462021e3d08b2739ae4e5dd4f5656b00d6db6cd0d9ed6aa27a5c49485"
+  },
+  "data/processed/rep_04/world_bank_carbon_price.parquet": {
+    "rows": 52584,
+    "columns": {
+      "carbon_price_FR": {
+        "dtype": "float64",
+        "missing": 0
+      },
+      "carbon_price_ES": {
+        "dtype": "float64",
+        "missing": 0
+      }
+    },
+    "sha256": "21f5073cab02bf1c791f6c4e055ffe16ef9dccad3cd9ed4d07ba41826f9b1010"
+  }
+}

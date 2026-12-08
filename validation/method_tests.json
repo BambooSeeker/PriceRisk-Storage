@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "tests": 28,
+  "modules": [
+    "dec_01/test_dec01",
+    "dec_03/test_variable_horizon",
+    "dec_06/test_joint_optimizer",
+    "mech_05/test_dependence",
+    "cal_01/test_endpoint_calibration",
+    "abl_matched/test_scoring",
+    "model_01/test_patchtst_units"
+  ]
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this software release and the associated article when using these materials."
+type: software
+title: "PriceRisk-Storage: probabilistic electricity prices, storage risk and market impact"
+authors:
+  - family-names: Hou
+    given-names: Peng
+  - family-names: Zhu
+    given-names: Jiawei
+  - family-names: Jin
+    given-names: Rongsen
+  - family-names: Zhou
+    given-names: Yue
+version: 1.0.0
+date-released: 2026-12-08
+repository-code: "https://github.com/BambooSeeker/PriceRisk-Storage"
+url: "https://github.com/BambooSeeker/PriceRisk-Storage/releases/tag/v1.0.0"
+license: MIT

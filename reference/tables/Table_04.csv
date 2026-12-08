@@ -1,0 +1,11 @@
+Market,Forecast method,Lower-tail exceedance (%),Upper-tail exceedance (%)
+FR,TFT,8.7,10.1
+FR,PatchTST,12.2,13.0
+FR,iTransformer,10.1,10.8
+FR,Chronos-2 LoRA,10.2,7.7
+FR,Graph-TailSHAPformer,16.1,10.4
+ES,TFT,9.4,7.0
+ES,PatchTST,11.1,13.0
+ES,iTransformer,12.3,9.7
+ES,Chronos-2 LoRA,10.2,8.8
+ES,Graph-TailSHAPformer,11.2,12.0

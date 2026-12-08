@@ -1,0 +1,18 @@
+Market,Dependence,Settlement,Feedback policy,Risk-control gain,Risk-control gain,Interaction,95% CI
+Market,Dependence,Settlement,Feedback policy,Price taking,Feedback,Interaction,95% CI
+FR,Historical,EPQC,Linear PQC,5.01,-0.91,-5.92,"[-7.41, -4.45]"
+FR,Historical,EPQC,Nonlinear EPQC,5.01,-0.96,-5.97,"[-7.55, -4.50]"
+FR,Historical,GBT,Linear PQC,9.70,1.66,-8.05,"[-10.31, -6.03]"
+FR,Historical,GBT,Nonlinear EPQC,9.70,2.18,-7.52,"[-9.73, -5.58]"
+FR,Profit CRPS selection,EPQC,Linear PQC,6.11,-2.38,-8.50,"[-10.54, -6.49]"
+FR,Profit CRPS selection,EPQC,Nonlinear EPQC,6.11,-2.05,-8.16,"[-10.19, -6.15]"
+FR,Profit CRPS selection,GBT,Linear PQC,12.71,1.22,-11.49,"[-14.11, -9.01]"
+FR,Profit CRPS selection,GBT,Nonlinear EPQC,12.71,2.10,-10.60,"[-13.19, -8.13]"
+ES,Historical,EPQC,Linear PQC,11.70,0.12,-11.59,"[-13.42, -9.84]"
+ES,Historical,EPQC,Nonlinear EPQC,11.70,0.58,-11.12,"[-13.14, -9.04]"
+ES,Historical,GBT,Linear PQC,14.29,1.06,-13.23,"[-15.24, -11.35]"
+ES,Historical,GBT,Nonlinear EPQC,14.29,1.36,-12.93,"[-15.17, -10.78]"
+ES,Profit CRPS selection,EPQC,Linear PQC,11.93,-1.31,-13.24,"[-15.31, -11.27]"
+ES,Profit CRPS selection,EPQC,Nonlinear EPQC,11.93,-0.73,-12.67,"[-14.94, -10.47]"
+ES,Profit CRPS selection,GBT,Linear PQC,15.42,-0.04,-15.46,"[-18.45, -12.75]"
+ES,Profit CRPS selection,GBT,Nonlinear EPQC,15.42,0.44,-14.98,"[-18.07, -12.19]"

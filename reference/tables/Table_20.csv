@@ -1,0 +1,6 @@
+Market,Method,Held-out R虏,"Test hourly
+observations"
+FR,Linear SCM,0.618,"10,103"
+FR,GBT,0.953,"10,103"
+ES,Linear SCM,0.854,"9,952"
+ES,GBT,0.956,"9,952"
