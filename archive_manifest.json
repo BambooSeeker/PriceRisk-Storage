@@ -1,62 +1,8 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "filename": "PriceRisk-Storage-research-v1.0.0.zip",
   "bytes": 283357965,
   "sha256": "08cdba75a1b02a8b930397ec022e65313a93f1bba3498b0ace52de7cca1aeeea",
-  "parts": [
-    {
-      "filename": "PriceRisk-Storage-research-v1.0.0.zip.part01",
-      "bytes": 33554432,
-      "sha256": "ed841063b5280e052b19d14d869e38dee05b5a9d595a9a8e249d63455f5702c7",
-      "url": "https://github.com/BambooSeeker/PriceRisk-Storage/releases/download/v1.0.1/PriceRisk-Storage-research-v1.0.0.zip.part01"
-    },
-    {
-      "filename": "PriceRisk-Storage-research-v1.0.0.zip.part02",
-      "bytes": 33554432,
-      "sha256": "2dd2a4529ec20e29293f5a9072417f2dfef2cd94e91c5de88e510e19823018c1",
-      "url": "https://github.com/BambooSeeker/PriceRisk-Storage/releases/download/v1.0.1/PriceRisk-Storage-research-v1.0.0.zip.part02"
-    },
-    {
-      "filename": "PriceRisk-Storage-research-v1.0.0.zip.part03",
-      "bytes": 33554432,
-      "sha256": "dabf5d548e8c7541daaf7888017e3bfa1cb4ccc839563ec9853dbb6310e02302",
-      "url": "https://github.com/BambooSeeker/PriceRisk-Storage/releases/download/v1.0.1/PriceRisk-Storage-research-v1.0.0.zip.part03"
-    },
-    {
-      "filename": "PriceRisk-Storage-research-v1.0.0.zip.part04",
-      "bytes": 33554432,
-      "sha256": "67989c768bab59e5357682fbe4e1840a1275dd3899e0ead508476f05de440521",
-      "url": "https://github.com/BambooSeeker/PriceRisk-Storage/releases/download/v1.0.1/PriceRisk-Storage-research-v1.0.0.zip.part04"
-    },
-    {
-      "filename": "PriceRisk-Storage-research-v1.0.0.zip.part05",
-      "bytes": 33554432,
-      "sha256": "3b764e2b84aa82f9bb9ceae40bbfeb8dac45e31fb73b6f31c6017f2bc10003e7",
-      "url": "https://github.com/BambooSeeker/PriceRisk-Storage/releases/download/v1.0.1/PriceRisk-Storage-research-v1.0.0.zip.part05"
-    },
-    {
-      "filename": "PriceRisk-Storage-research-v1.0.0.zip.part06",
-      "bytes": 33554432,
-      "sha256": "9cc70fc5b911ae3c88843bd62ad7fa0edb4422c7d178e8e483c47ae2d448323f",
-      "url": "https://github.com/BambooSeeker/PriceRisk-Storage/releases/download/v1.0.1/PriceRisk-Storage-research-v1.0.0.zip.part06"
-    },
-    {
-      "filename": "PriceRisk-Storage-research-v1.0.0.zip.part07",
-      "bytes": 33554432,
-      "sha256": "b96e2187a6bf0f1f5855632a08f9f281eeded4697f368b0b95f04e27d3099ad0",
-      "url": "https://github.com/BambooSeeker/PriceRisk-Storage/releases/download/v1.0.1/PriceRisk-Storage-research-v1.0.0.zip.part07"
-    },
-    {
-      "filename": "PriceRisk-Storage-research-v1.0.0.zip.part08",
-      "bytes": 33554432,
-      "sha256": "ecad7cbeeb661c2b1f06b60b6ff7ebee37898df51a8ff4c7850df66fefcd0d1f",
-      "url": "https://github.com/BambooSeeker/PriceRisk-Storage/releases/download/v1.0.1/PriceRisk-Storage-research-v1.0.0.zip.part08"
-    },
-    {
-      "filename": "PriceRisk-Storage-research-v1.0.0.zip.part09",
-      "bytes": 14922509,
-      "sha256": "f54392e28264b9ae28c1773c024be9c25800e11ebb15eeae2a5f59ccf185c35d",
-      "url": "https://github.com/BambooSeeker/PriceRisk-Storage/releases/download/v1.0.1/PriceRisk-Storage-research-v1.0.0.zip.part09"
-    }
-  ]
+  "url": "https://github.com/BambooSeeker/PriceRisk-Storage/releases/download/v1.0.0/PriceRisk-Storage-research-v1.0.0.zip",
+  "data_version": "1.0.0"
 }

@@ -20,10 +20,10 @@ def main():
         if not p.exists() or sha(p)!=spec['sha256']:
             tmp=p.with_suffix('.download')
             with tmp.open('wb') as out:
-                for part in spec['parts']:
+                for part in spec.get('parts',[spec]):
                     local=folder/part['filename']
                     if not local.exists() or sha(local)!=part['sha256']:
-                        req=urllib.request.Request(part['url'],headers={'User-Agent':'PriceRisk-Storage/1.0.1'})
+                        req=urllib.request.Request(part['url'],headers={'User-Agent':'PriceRisk-Storage/1.0.2'})
                         with urllib.request.urlopen(req,timeout=120) as response,local.open('wb') as stream:shutil.copyfileobj(response,stream,1024*1024)
                     if sha(local)!=part['sha256']:raise ValueError('Part checksum mismatch: '+local.name)
                     with local.open('rb') as stream:shutil.copyfileobj(stream,out,1024*1024)
