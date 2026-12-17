@@ -4,7 +4,6 @@ from __future__ import annotations
 import numpy as np
 from scipy.spatial.distance import pdist
 from scipy.stats import norm, rankdata
-from sklearn.covariance import LedoitWolf
 
 Z90 = float(norm.ppf(.9))
 
@@ -36,6 +35,7 @@ def residual_correlation(errors):
         raise ValueError("At least ten complete residual days required")
     ranks = np.column_stack([rankdata(v, method="average") for v in errors.T])
     gaussian = norm.ppf((ranks - .5) / len(errors))
+    from sklearn.covariance import LedoitWolf
     covariance = LedoitWolf().fit(gaussian).covariance_
     scale = np.sqrt(np.maximum(np.diag(covariance), 1e-12))
     corr = covariance / np.outer(scale, scale)

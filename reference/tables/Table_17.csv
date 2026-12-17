@@ -1,8 +1,4 @@
-Market,"Portfolio
-(GW)","Baseline outside
-(%)","Post-injection outside
-(all hours, %)","Post-injection outside
-(active hours, %)"
+Market,Portfolio (GW),Baseline outside (%),"Post-injection outside (all hours, %)","Post-injection outside (active hours, %)"
 FR,0.12,10.95,10.95,9.44
 FR,1,10.95,10.93,8.35
 FR,1.5,10.95,10.93,8.17

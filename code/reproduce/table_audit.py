@@ -27,8 +27,14 @@ ARM={'Independent':'independent','Historical':'legacy','Residual':'residual',
      'Energy-score selection':'energy_selected','Profit CRPS selection':'profit_selected'}
 DMODEL={'Chronos-2 LoRA':'Chronos-2-LoRA','TFT':'TFT-inspired','Graph-TailSHAPformer':'Graph-matched-full'}
 
-def audit():
-    tables={int(k):v for k,v in json.loads((ROOT/'reference/table_reference.json').read_text()).items()}
+POL.update({'Linear':'linear_pqc','Nonlinear':'nonlinear_epqc'})
+ARM.update({'Historical prices':'legacy','Forecast errors':'residual',
+            'Energy score selection':'energy_selected','Profit CRPS':'profit_selected'})
+
+def audit(outdir=None):
+    from settled_tail import recompute
+    tail_results=recompute(outdir)
+    tables={int(k):v for k,v in json.loads((ROOT/'reference/table_reference.json').read_text(encoding='utf-8')).items()}
     risk=read(DATA/'risk_response_all_models.csv');changes=read(DATA/'risk_response_paired_changes.csv')
     fore=read(OLD/'matched_forecast_annual.csv');fore_ci=read(OLD/'matched_forecast_paired_changes.csv')
     mat=read(OLD/'matched_decision_annual.csv');mat_ci=read(OLD/'matched_decision_paired_changes.csv')
@@ -62,8 +68,8 @@ def audit():
             m=row[0];e=list(row)
             if n in [3,4]:
                 s=score[m,row[1]]
-                if n==3:e[2:]=[f(s[k],3 if k=='coverage' else 1 if k=='width' else 2) for k in ['mae','rmse','pinball','coverage','width','interval_score80']]
-                else:e[2:]=[f(s[k],3) for k in ['below_q10','above_q90']]
+                if n==3:e[2:]=[f(100*s[k],1) if k=='coverage' else f(s[k],1 if k=='width' else 2) for k in ['mae','rmse','pinball','coverage','width','interval_score80']]
+                else:e[2:]=[f(100*s[k],1) for k in ['below_q10','above_q90']]
             elif n in [5,6,7]:
                 w=float(row[2]) if n!=5 else 0.;model=MODELS[row[1]]
                 r=one(changes if n==7 else risk,market=m,model=model,risk_weight=w)
@@ -83,13 +89,13 @@ def audit():
                     e[3:]=[f(r.mean_profit),f(r.p5_profit),str(int(r.negative_profit_days)),f(r.mean_throughput_mwh)] if n==10 else [f(r.mean_change),ci(r),f(r.p5_change),ci(r,'p5')]
             elif n==12:
                 r=one(dep,market=m,model=DMODEL[row[1]],arm=ARM[row[2]],risk_weight=.5)
-                e[3:]=[f(r.energy_score,3),f(r.variogram_score,3),f(r.mean_profit_eur_day),f(r.p5_profit_eur_day)]
+                e[3:]=[f(r.energy_score,3),f(r.variogram_score,3),f(r.projected_profit_crps,3),f(r.mean_profit_eur_day),f(r.p5_profit_eur_day)]
             elif n in [13,14]:
                 r=one(cap,market=m,power_mw=float(row[1])*1000)
                 if n==13:
                     j=one(ind_ci,market=m,power_mw=float(row[1])*1000,policy='nonlinear_epqc')
                     e[2:]=[f(r.profit_gain_eur_day/1000),f(r.profit_gain_pct),f(j.profit_gain_eur_day/1000),f(j.profit_gain_pct),f'[{j.gain_ci_low/1000:.2f}, {j.gain_ci_high/1000:.2f}]']
-                else:e[2:]=[f'[{r.profit_gain_ci_low_eur_day/1000:.2f}, {r.profit_gain_ci_high_eur_day/1000:.2f}]',f(r.price_taker_p5_eur_day/1000),f(r.epqc_p5_eur_day/1000),f(r.positive_gain_day_share,3)]
+                else:e[2:]=[f'[{r.profit_gain_ci_low_eur_day/1000:.2f}, {r.profit_gain_ci_high_eur_day/1000:.2f}]',f(r.price_taker_p5_eur_day/1000),f(r.epqc_p5_eur_day/1000),f(100*r.positive_gain_day_share,1)]
             elif n==15:
                 r=one(ind,market=m,power_mw=float(row[1])*1000,policy=POL[row[2]])
                 e[3:]=[f(r.mean_profit/1000),f(r.p5_profit/1000),str(int(r.negative_days)),f(100*r.shifted_outside_share)]
@@ -104,6 +110,8 @@ def audit():
                 feed=one(joint_ci,**keys,contrast='risk_effect',policy=POL[row[3]])
                 inter=one(joint_ci,**keys,contrast='mean_risk_feedback_interaction',policy=POL[row[3]])
                 e[4:]=[f(taker.mean_change/1000),f(feed.mean_change/1000),f(inter.mean_change/1000),f'[{inter.mean_ci_low/1000:.2f}, {inter.mean_ci_high/1000:.2f}]']
+                r=one(tail_results,market=m,arm=keys['arm'],settlement=keys['settlement'],policy=POL[row[3]])
+                e.extend([f(r.tail_change/1000),f'[{r.tail_low/1000:.2f}, {r.tail_high/1000:.2f}]'])
             elif n==19:
                 keys=dict(market=m,arm='legacy',settlement='independent_gbt',policy=POL[row[1]])
                 a=one(joint,**keys,risk_weight=0);b=one(joint,**keys,risk_weight=.5)
@@ -112,25 +120,22 @@ def audit():
             elif n==20:
                 r=one(nodes[m],node='price_da_'+m);e[2:]=[f(r.linear_r2 if row[1]=='Linear SCM' else r.gbt_r2,3),f'{r.test_rows:,}']
             elif n==21:
-                key={'carbon':'carbon_price_','nuclear':'nuclear_avail_rte_','load':'load_da_','reservoir':'filling_rate_',
-                     'gas':'gas_price_','solar':'solar_da_','wind':'wind_da_'}[row[1]]+m
+                key={'Carbon price':'carbon_price_','Nuclear availability':'nuclear_avail_rte_','Load forecast':'load_da_','Reservoir filling':'filling_rate_',
+                     'Gas price':'gas_price_','Solar forecast':'solar_da_','Wind forecast':'wind_da_'}[row[1]]+m
                 r=one(flow,market=m,parent=key);e[2]=f(r.mean_absolute_flow,1)
             elif n==22:
                 r=one(amp,market=m,feature_group=row[1].replace(' ','_'));j=one(norm,market=m,feature_group=row[1].replace(' ','_'))
                 e[2:]=[f(r.typical),f(r['tail']),f(r.tail_to_typical_ratio),f(j.mean_difference_pp),f'[{j.selected_month_pair_ci_low:.2f}, {j.selected_month_pair_ci_high:.2f}]']
+            assert len(row)==len(e),(n,ix,len(row),len(e))
             for col,(a,b) in enumerate(zip(row,e)):
                 if a!=b:checks.append(dict(table=n,row=ix,column=col,manuscript=a,source=b))
             out.append(e)
         expected[n]=out
-    # Percentage display is computed from full precision source, never from rounded table fractions.
-    pct={3:{},4:{},14:{}}
-    for n in [3,4]:
-        for i,row in enumerate(tables[n][1:]):
-            s=score[row[0],row[1]]
-            pct[n][i]={5:f(100*s['coverage'],1)} if n==3 else {2:f(100*s['below_q10'],1),3:f(100*s['above_q90'],1)}
-    for i,row in enumerate(tables[14][1:]):pct[14][i]={5:f(100*one(cap,market=row[0],power_mw=float(row[1])*1000).positive_gain_day_share,1)}
-    return dict(tables=tables,expected=expected,percentage_display=pct,mismatches=checks,files=FILES,
-                tables_checked=20,numeric_cells_checked=sum(sum(any(c.isdigit() for c in value) for value in row[2:]) for rows in expected.values() for row in rows))
+    return dict(tables=tables,expected=expected,mismatches=checks,files=FILES,
+                tables_checked=len(expected),numeric_cells_checked=sum(
+                    sum(any(c.isdigit() for c in value) for value in row[2:])
+                    for rows in expected.values() for row in rows),
+                tail_comparisons=len(tail_results),tail_intervals_positive=int((tail_results.tail_low>0).sum()))
 
 if __name__=='__main__':
-    a=audit();print(json.dumps({k:v for k,v in a.items() if k not in ['tables','expected','percentage_display','files']},ensure_ascii=False,indent=2))
+    a=audit();print(json.dumps({k:v for k,v in a.items() if k not in ['tables','expected','files']},ensure_ascii=False,indent=2))

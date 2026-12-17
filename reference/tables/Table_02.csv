@@ -1,10 +1,10 @@
-Element,Specification
-Markets and evaluation,France and Spain; local delivery days in 2023; 349 and 365 common decision days
-Forecast information,"168-h price history; day-ahead load, wind, solar, scheduled exchange, residual load and calendar variables"
-Forecast methods,TFT; PatchTST; iTransformer; Chronos-2 LoRA; Graph-TailSHAPformer
-Forecast target,"Local day-ahead price trajectory with 23, 24 or 25 delivery periods"
-Probabilistic output,"q10, q50 and q90; validation-month interval calibration"
-Price-taking storage,1 MW/1 MWh; 0.95 charge/discharge efficiency; 5 EUR/MWh throughput cost; terminal SOC fixed
-Price-maker portfolios,120 MW to 4 GW; one-hour energy capacity; 20 demand-error scenarios; linear PQC and nonlinear EPQC
-Joint risk-feedback,2 GW/2 GWh; 365 fixed-marginal price scenarios; risk weights 0 and 0.5; exclusive operating modes; two settlement responses
-Mechanism view,"Schreyer concurrent market and ERA5 variables; Linear SCM, GBT and Shapley Flow"
+Setting,Specification
+Delivery days,"France, 349 days (8,375 h) and Spain, 365 days (8,760 h)"
+History and delivery,"W = 168 h of price history and H = 23, 24 or 25 local delivery hours"
+Forecast inputs,"Load, wind and solar forecasts, scheduled net exports and calendar variables. Graph-TailSHAPformer also uses forecast residual load."
+Hourly prices,"Quantiles at 0.10, 0.50 and 0.90, central coverage C = 80% and S = 365 price trajectories per day"
+Single battery,"P = 1 MW, E = 1 MWh, η_c = η_d = 0.95, κ = 5 EUR/MWh and e_0 = 0 MWh"
+Risk preferences,"Loss CVaR at α = 0.95 with λ = 0, 0.25, 0.5 or 1 for each forecaster"
+Capacity comparison,"0.12, 1, 1.5, 2 and 4 GW at one-hour duration, with 20 residual demand scenarios per day"
+Joint comparison,"2 GW and 2 GWh, S = 365 price trajectories per day, λ = 0 or 0.5 and mutually exclusive charging and discharging"
+Portfolio settlement,Observed prices adjusted for net injection using the EPQC or a separately fitted monotone GBT model

@@ -12,7 +12,6 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT/"code/model_01"))
 from market_day_samples import delivery_timestamps, MARKET_TIMEZONES
-from dependence import paired_intervals
 
 DEC04 = ROOT/"experiments/DEC-04-spqc-price-maker-bidding/results/local_day_revision_20261006"
 DEC05 = ROOT/"experiments/DEC-05-independent-response/results/rolling_20261006"

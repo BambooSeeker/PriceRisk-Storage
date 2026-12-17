@@ -23,7 +23,7 @@ def main():
                 for part in spec.get('parts',[spec]):
                     local=folder/part['filename']
                     if not local.exists() or sha(local)!=part['sha256']:
-                        req=urllib.request.Request(part['url'],headers={'User-Agent':'PriceRisk-Storage/1.0.2'})
+                        req=urllib.request.Request(part['url'],headers={'User-Agent':'PriceRisk-Storage/1.1.0'})
                         with urllib.request.urlopen(req,timeout=120) as response,local.open('wb') as stream:shutil.copyfileobj(response,stream,1024*1024)
                     if sha(local)!=part['sha256']:raise ValueError('Part checksum mismatch: '+local.name)
                     with local.open('rb') as stream:shutil.copyfileobj(stream,out,1024*1024)

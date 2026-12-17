@@ -1,0 +1,2141 @@
+{
+  "width": 1000,
+  "height": 624,
+  "objects": [
+    {
+      "kind": "rect",
+      "x": 14,
+      "y": 14,
+      "w": 279,
+      "h": 351,
+      "fill": null,
+      "stroke": "#111111",
+      "lw": 0.8
+    },
+    {
+      "kind": "rect",
+      "x": 342,
+      "y": 14,
+      "w": 317,
+      "h": 351,
+      "fill": null,
+      "stroke": "#111111",
+      "lw": 0.8
+    },
+    {
+      "kind": "rect",
+      "x": 708,
+      "y": 14,
+      "w": 278,
+      "h": 351,
+      "fill": null,
+      "stroke": "#111111",
+      "lw": 0.8
+    },
+    {
+      "kind": "rect",
+      "x": 14,
+      "y": 414,
+      "w": 645,
+      "h": 196,
+      "fill": null,
+      "stroke": "#111111",
+      "lw": 0.8
+    },
+    {
+      "kind": "rect",
+      "x": 708,
+      "y": 414,
+      "w": 278,
+      "h": 196,
+      "fill": null,
+      "stroke": "#111111",
+      "lw": 0.8
+    },
+    {
+      "kind": "text",
+      "x": 28,
+      "y": 44,
+      "text": "a  Fixed hourly samples",
+      "size": 22,
+      "anchor": "left",
+      "font": "JournalBold",
+      "color": "#111111",
+      "width": 222.4599609375
+    },
+    {
+      "kind": "text",
+      "x": 358,
+      "y": 44,
+      "text": "b  Gaussian rank coupling",
+      "size": 22,
+      "anchor": "left",
+      "font": "JournalBold",
+      "color": "#111111",
+      "width": 246.98437499999997
+    },
+    {
+      "kind": "text",
+      "x": 723,
+      "y": 44,
+      "text": "c  Joint price trajectories",
+      "size": 22,
+      "anchor": "left",
+      "font": "JournalBold",
+      "color": "#111111",
+      "width": 234.5556640625
+    },
+    {
+      "kind": "line",
+      "x": 295,
+      "y": 195,
+      "xx": 339,
+      "yy": 195,
+      "color": "#111111",
+      "lw": 1,
+      "dash": false
+    },
+    {
+      "kind": "polygon",
+      "points": [
+        [
+          339,
+          195
+        ],
+        [
+          331.0,
+          199.0
+        ],
+        [
+          331.0,
+          191.0
+        ]
+      ],
+      "fill": "#111111"
+    },
+    {
+      "kind": "line",
+      "x": 662,
+      "y": 195,
+      "xx": 705,
+      "yy": 195,
+      "color": "#111111",
+      "lw": 1,
+      "dash": false
+    },
+    {
+      "kind": "polygon",
+      "points": [
+        [
+          705,
+          195
+        ],
+        [
+          697.0,
+          199.0
+        ],
+        [
+          697.0,
+          191.0
+        ]
+      ],
+      "fill": "#111111"
+    },
+    {
+      "kind": "text",
+      "x": 153,
+      "y": 79,
+      "text": "Calibrated hourly quantiles",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 195.95214843750003
+    },
+    {
+      "kind": "text",
+      "x": 91.2802001953125,
+      "y": 111,
+      "text": "u",
+      "size": 21,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 10.5
+    },
+    {
+      "kind": "text",
+      "x": 101.7802001953125,
+      "y": 116,
+      "text": "j",
+      "size": 14.7,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 4.084130859375
+    },
+    {
+      "kind": "text",
+      "x": 105.8643310546875,
+      "y": 111,
+      "text": " = (j − 1/2)/S",
+      "size": 21,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 108.85546875
+    },
+    {
+      "kind": "text",
+      "x": 98.65029296875,
+      "y": 142,
+      "text": "V",
+      "size": 21,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 15.165527343750002
+    },
+    {
+      "kind": "text",
+      "x": 113.8158203125,
+      "y": 147,
+      "text": "j,h",
+      "size": 14.7,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 15.109130859375
+    },
+    {
+      "kind": "text",
+      "x": 128.924951171875,
+      "y": 142,
+      "text": " = F",
+      "size": 21,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 34.0224609375
+    },
+    {
+      "kind": "text",
+      "x": 162.947412109375,
+      "y": 135,
+      "text": "−1",
+      "size": 13.65,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 14.523120117187501
+    },
+    {
+      "kind": "text",
+      "x": 162.947412109375,
+      "y": 147,
+      "text": "h",
+      "size": 14.7,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.35
+    },
+    {
+      "kind": "text",
+      "x": 178.947412109375,
+      "y": 142,
+      "text": "(u",
+      "size": 21,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 17.4931640625
+    },
+    {
+      "kind": "text",
+      "x": 196.27241210937498,
+      "y": 147,
+      "text": "j",
+      "size": 14.7,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 4.084130859375
+    },
+    {
+      "kind": "text",
+      "x": 200.35654296874998,
+      "y": 142,
+      "text": ")",
+      "size": 21,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 6.9931640625
+    },
+    {
+      "kind": "text",
+      "x": 89,
+      "y": 172,
+      "text": "h1",
+      "size": 17,
+      "anchor": "center",
+      "font": "JournalItalic",
+      "color": "#111111",
+      "width": 17.0
+    },
+    {
+      "kind": "text",
+      "x": 140,
+      "y": 172,
+      "text": "h2",
+      "size": 17,
+      "anchor": "center",
+      "font": "JournalItalic",
+      "color": "#111111",
+      "width": 17.0
+    },
+    {
+      "kind": "text",
+      "x": 191,
+      "y": 172,
+      "text": "h3",
+      "size": 17,
+      "anchor": "center",
+      "font": "JournalItalic",
+      "color": "#111111",
+      "width": 17.0
+    },
+    {
+      "kind": "text",
+      "x": 242,
+      "y": 172,
+      "text": "h4",
+      "size": 17,
+      "anchor": "center",
+      "font": "JournalItalic",
+      "color": "#111111",
+      "width": 17.0
+    },
+    {
+      "kind": "rect",
+      "x": 75.0,
+      "y": 179,
+      "w": 28,
+      "h": 24,
+      "fill": "#4c93c4",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 89,
+      "y": 196,
+      "text": "1",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 126.0,
+      "y": 179,
+      "w": 28,
+      "h": 24,
+      "fill": "#4c93c4",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 140,
+      "y": 196,
+      "text": "1",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 177.0,
+      "y": 179,
+      "w": 28,
+      "h": 24,
+      "fill": "#4c93c4",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 191,
+      "y": 196,
+      "text": "1",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 228.0,
+      "y": 179,
+      "w": 28,
+      "h": 24,
+      "fill": "#4c93c4",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 242,
+      "y": 196,
+      "text": "1",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 75.0,
+      "y": 210,
+      "w": 28,
+      "h": 24,
+      "fill": "#84bce0",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 89,
+      "y": 227,
+      "text": "2",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 126.0,
+      "y": 210,
+      "w": 28,
+      "h": 24,
+      "fill": "#84bce0",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 140,
+      "y": 227,
+      "text": "2",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 177.0,
+      "y": 210,
+      "w": 28,
+      "h": 24,
+      "fill": "#84bce0",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 191,
+      "y": 227,
+      "text": "2",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 228.0,
+      "y": 210,
+      "w": 28,
+      "h": 24,
+      "fill": "#84bce0",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 242,
+      "y": 227,
+      "text": "2",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 75.0,
+      "y": 241,
+      "w": 28,
+      "h": 24,
+      "fill": "#d8d8d8",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 89,
+      "y": 258,
+      "text": "3",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 126.0,
+      "y": 241,
+      "w": 28,
+      "h": 24,
+      "fill": "#d8d8d8",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 140,
+      "y": 258,
+      "text": "3",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 177.0,
+      "y": 241,
+      "w": 28,
+      "h": 24,
+      "fill": "#d8d8d8",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 191,
+      "y": 258,
+      "text": "3",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 228.0,
+      "y": 241,
+      "w": 28,
+      "h": 24,
+      "fill": "#d8d8d8",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 242,
+      "y": 258,
+      "text": "3",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 75.0,
+      "y": 272,
+      "w": 28,
+      "h": 24,
+      "fill": "#efc16c",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 89,
+      "y": 289,
+      "text": "4",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 126.0,
+      "y": 272,
+      "w": 28,
+      "h": 24,
+      "fill": "#efc16c",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 140,
+      "y": 289,
+      "text": "4",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 177.0,
+      "y": 272,
+      "w": 28,
+      "h": 24,
+      "fill": "#efc16c",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 191,
+      "y": 289,
+      "text": "4",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 228.0,
+      "y": 272,
+      "w": 28,
+      "h": 24,
+      "fill": "#efc16c",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 242,
+      "y": 289,
+      "text": "4",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 75.0,
+      "y": 303,
+      "w": 28,
+      "h": 24,
+      "fill": "#dc7b6f",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 89,
+      "y": 320,
+      "text": "5",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 126.0,
+      "y": 303,
+      "w": 28,
+      "h": 24,
+      "fill": "#dc7b6f",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 140,
+      "y": 320,
+      "text": "5",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 177.0,
+      "y": 303,
+      "w": 28,
+      "h": 24,
+      "fill": "#dc7b6f",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 191,
+      "y": 320,
+      "text": "5",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 228.0,
+      "y": 303,
+      "w": 28,
+      "h": 24,
+      "fill": "#dc7b6f",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 242,
+      "y": 320,
+      "text": "5",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "text",
+      "x": 45,
+      "y": 195,
+      "text": "low",
+      "size": 15,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#858585",
+      "width": 22.5
+    },
+    {
+      "kind": "text",
+      "x": 43,
+      "y": 318,
+      "text": "high",
+      "size": 15,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#858585",
+      "width": 26.66748046875
+    },
+    {
+      "kind": "text",
+      "x": 153,
+      "y": 349,
+      "text": "Fixed hourly sample sets",
+      "size": 17,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 169.51025390625
+    },
+    {
+      "kind": "text",
+      "x": 424.2291748046875,
+      "y": 82,
+      "text": "z = Lε,   LL",
+      "size": 22,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 104.7255859375
+    },
+    {
+      "kind": "text",
+      "x": 528.9547607421875,
+      "y": 75,
+      "text": "T",
+      "size": 14.3,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 8.735009765625
+    },
+    {
+      "kind": "text",
+      "x": 537.6897705078126,
+      "y": 82,
+      "text": " = R",
+      "size": 22,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 38.0810546875
+    },
+    {
+      "kind": "text",
+      "x": 500,
+      "y": 111,
+      "text": "ε ~ N(0, I)",
+      "size": 19,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 79.46044921875
+    },
+    {
+      "kind": "text",
+      "x": 414,
+      "y": 149,
+      "text": "h1",
+      "size": 17,
+      "anchor": "center",
+      "font": "JournalItalic",
+      "color": "#111111",
+      "width": 17.0
+    },
+    {
+      "kind": "text",
+      "x": 474,
+      "y": 149,
+      "text": "h2",
+      "size": 17,
+      "anchor": "center",
+      "font": "JournalItalic",
+      "color": "#111111",
+      "width": 17.0
+    },
+    {
+      "kind": "text",
+      "x": 534,
+      "y": 149,
+      "text": "h3",
+      "size": 17,
+      "anchor": "center",
+      "font": "JournalItalic",
+      "color": "#111111",
+      "width": 17.0
+    },
+    {
+      "kind": "text",
+      "x": 594,
+      "y": 149,
+      "text": "h4",
+      "size": 17,
+      "anchor": "center",
+      "font": "JournalItalic",
+      "color": "#111111",
+      "width": 17.0
+    },
+    {
+      "kind": "text",
+      "x": 414,
+      "y": 178,
+      "text": "-0.39",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 37.49414062500001
+    },
+    {
+      "kind": "text",
+      "x": 474,
+      "y": 178,
+      "text": "-0.25",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 37.49414062500001
+    },
+    {
+      "kind": "text",
+      "x": 534,
+      "y": 178,
+      "text": "-0.29",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 37.49414062500001
+    },
+    {
+      "kind": "text",
+      "x": 594,
+      "y": 178,
+      "text": "-0.33",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 37.49414062500001
+    },
+    {
+      "kind": "text",
+      "x": 414,
+      "y": 208,
+      "text": "+0.06",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 41.65136718750001
+    },
+    {
+      "kind": "text",
+      "x": 474,
+      "y": 208,
+      "text": "-0.11",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 37.49414062500001
+    },
+    {
+      "kind": "text",
+      "x": 534,
+      "y": 208,
+      "text": "+0.13",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 41.65136718750001
+    },
+    {
+      "kind": "text",
+      "x": 594,
+      "y": 208,
+      "text": "+0.06",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 41.65136718750001
+    },
+    {
+      "kind": "text",
+      "x": 414,
+      "y": 238,
+      "text": "+0.57",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 41.65136718750001
+    },
+    {
+      "kind": "text",
+      "x": 474,
+      "y": 238,
+      "text": "-0.05",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 37.49414062500001
+    },
+    {
+      "kind": "text",
+      "x": 534,
+      "y": 238,
+      "text": "-0.28",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 37.49414062500001
+    },
+    {
+      "kind": "text",
+      "x": 594,
+      "y": 238,
+      "text": "-0.80",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 37.49414062500001
+    },
+    {
+      "kind": "text",
+      "x": 414,
+      "y": 268,
+      "text": "-1.67",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 37.49414062500001
+    },
+    {
+      "kind": "text",
+      "x": 474,
+      "y": 268,
+      "text": "-2.75",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 37.49414062500001
+    },
+    {
+      "kind": "text",
+      "x": 534,
+      "y": 268,
+      "text": "-1.94",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 37.49414062500001
+    },
+    {
+      "kind": "text",
+      "x": 594,
+      "y": 268,
+      "text": "-1.97",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 37.49414062500001
+    },
+    {
+      "kind": "text",
+      "x": 414,
+      "y": 298,
+      "text": "-0.76",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 37.49414062500001
+    },
+    {
+      "kind": "text",
+      "x": 474,
+      "y": 298,
+      "text": "-0.95",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 37.49414062500001
+    },
+    {
+      "kind": "text",
+      "x": 534,
+      "y": 298,
+      "text": "-0.39",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 37.49414062500001
+    },
+    {
+      "kind": "text",
+      "x": 594,
+      "y": 298,
+      "text": "+0.11",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 41.65136718750001
+    },
+    {
+      "kind": "line",
+      "x": 385,
+      "y": 159,
+      "xx": 385,
+      "yy": 306,
+      "color": "#111111",
+      "lw": 0.65,
+      "dash": false
+    },
+    {
+      "kind": "line",
+      "x": 625,
+      "y": 159,
+      "xx": 625,
+      "yy": 306,
+      "color": "#111111",
+      "lw": 0.65,
+      "dash": false
+    },
+    {
+      "kind": "text",
+      "x": 500,
+      "y": 328,
+      "text": "Column-wise ranks",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 140.48437500000003
+    },
+    {
+      "kind": "text",
+      "x": 500,
+      "y": 352,
+      "text": "Within-hour permutation",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 180.45703125000003
+    },
+    {
+      "kind": "text",
+      "x": 781,
+      "y": 112,
+      "text": "h1",
+      "size": 17,
+      "anchor": "center",
+      "font": "JournalItalic",
+      "color": "#111111",
+      "width": 17.0
+    },
+    {
+      "kind": "text",
+      "x": 832,
+      "y": 112,
+      "text": "h2",
+      "size": 17,
+      "anchor": "center",
+      "font": "JournalItalic",
+      "color": "#111111",
+      "width": 17.0
+    },
+    {
+      "kind": "text",
+      "x": 883,
+      "y": 112,
+      "text": "h3",
+      "size": 17,
+      "anchor": "center",
+      "font": "JournalItalic",
+      "color": "#111111",
+      "width": 17.0
+    },
+    {
+      "kind": "text",
+      "x": 934,
+      "y": 112,
+      "text": "h4",
+      "size": 17,
+      "anchor": "center",
+      "font": "JournalItalic",
+      "color": "#111111",
+      "width": 17.0
+    },
+    {
+      "kind": "text",
+      "x": 736,
+      "y": 148,
+      "text": "s1",
+      "size": 16,
+      "anchor": "center",
+      "font": "JournalItalic",
+      "color": "#111111",
+      "width": 14.2265625
+    },
+    {
+      "kind": "line",
+      "x": 760,
+      "y": 157,
+      "xx": 953,
+      "yy": 157,
+      "color": "#dedede",
+      "lw": 0.45,
+      "dash": false
+    },
+    {
+      "kind": "rect",
+      "x": 762.5,
+      "y": 131,
+      "w": 37,
+      "h": 24,
+      "fill": "#d8d8d8",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 781,
+      "y": 148,
+      "text": "3",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 813.5,
+      "y": 131,
+      "w": 37,
+      "h": 24,
+      "fill": "#d8d8d8",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 832,
+      "y": 148,
+      "text": "3",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 864.5,
+      "y": 131,
+      "w": 37,
+      "h": 24,
+      "fill": "#d8d8d8",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 883,
+      "y": 148,
+      "text": "3",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 915.5,
+      "y": 131,
+      "w": 37,
+      "h": 24,
+      "fill": "#d8d8d8",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 934,
+      "y": 148,
+      "text": "3",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "text",
+      "x": 736,
+      "y": 179,
+      "text": "s2",
+      "size": 16,
+      "anchor": "center",
+      "font": "JournalItalic",
+      "color": "#111111",
+      "width": 14.2265625
+    },
+    {
+      "kind": "line",
+      "x": 760,
+      "y": 188,
+      "xx": 953,
+      "yy": 188,
+      "color": "#dedede",
+      "lw": 0.45,
+      "dash": false
+    },
+    {
+      "kind": "rect",
+      "x": 762.5,
+      "y": 162,
+      "w": 37,
+      "h": 24,
+      "fill": "#efc16c",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 781,
+      "y": 179,
+      "text": "4",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 813.5,
+      "y": 162,
+      "w": 37,
+      "h": 24,
+      "fill": "#efc16c",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 832,
+      "y": 179,
+      "text": "4",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 864.5,
+      "y": 162,
+      "w": 37,
+      "h": 24,
+      "fill": "#dc7b6f",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 883,
+      "y": 179,
+      "text": "5",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 915.5,
+      "y": 162,
+      "w": 37,
+      "h": 24,
+      "fill": "#efc16c",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 934,
+      "y": 179,
+      "text": "4",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "text",
+      "x": 736,
+      "y": 210,
+      "text": "s3",
+      "size": 16,
+      "anchor": "center",
+      "font": "JournalItalic",
+      "color": "#111111",
+      "width": 14.2265625
+    },
+    {
+      "kind": "line",
+      "x": 760,
+      "y": 219,
+      "xx": 953,
+      "yy": 219,
+      "color": "#dedede",
+      "lw": 0.45,
+      "dash": false
+    },
+    {
+      "kind": "rect",
+      "x": 762.5,
+      "y": 193,
+      "w": 37,
+      "h": 24,
+      "fill": "#dc7b6f",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 781,
+      "y": 210,
+      "text": "5",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 813.5,
+      "y": 193,
+      "w": 37,
+      "h": 24,
+      "fill": "#dc7b6f",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 832,
+      "y": 210,
+      "text": "5",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 864.5,
+      "y": 193,
+      "w": 37,
+      "h": 24,
+      "fill": "#efc16c",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 883,
+      "y": 210,
+      "text": "4",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 915.5,
+      "y": 193,
+      "w": 37,
+      "h": 24,
+      "fill": "#84bce0",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 934,
+      "y": 210,
+      "text": "2",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "text",
+      "x": 736,
+      "y": 241,
+      "text": "s4",
+      "size": 16,
+      "anchor": "center",
+      "font": "JournalItalic",
+      "color": "#111111",
+      "width": 14.2265625
+    },
+    {
+      "kind": "line",
+      "x": 760,
+      "y": 250,
+      "xx": 953,
+      "yy": 250,
+      "color": "#dedede",
+      "lw": 0.45,
+      "dash": false
+    },
+    {
+      "kind": "rect",
+      "x": 762.5,
+      "y": 224,
+      "w": 37,
+      "h": 24,
+      "fill": "#4c93c4",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 781,
+      "y": 241,
+      "text": "1",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 813.5,
+      "y": 224,
+      "w": 37,
+      "h": 24,
+      "fill": "#4c93c4",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 832,
+      "y": 241,
+      "text": "1",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 864.5,
+      "y": 224,
+      "w": 37,
+      "h": 24,
+      "fill": "#4c93c4",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 883,
+      "y": 241,
+      "text": "1",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 915.5,
+      "y": 224,
+      "w": 37,
+      "h": 24,
+      "fill": "#4c93c4",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 934,
+      "y": 241,
+      "text": "1",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "text",
+      "x": 736,
+      "y": 272,
+      "text": "s5",
+      "size": 16,
+      "anchor": "center",
+      "font": "JournalItalic",
+      "color": "#111111",
+      "width": 14.2265625
+    },
+    {
+      "kind": "line",
+      "x": 760,
+      "y": 281,
+      "xx": 953,
+      "yy": 281,
+      "color": "#dedede",
+      "lw": 0.45,
+      "dash": false
+    },
+    {
+      "kind": "rect",
+      "x": 762.5,
+      "y": 255,
+      "w": 37,
+      "h": 24,
+      "fill": "#84bce0",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 781,
+      "y": 272,
+      "text": "2",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 813.5,
+      "y": 255,
+      "w": 37,
+      "h": 24,
+      "fill": "#84bce0",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 832,
+      "y": 272,
+      "text": "2",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 864.5,
+      "y": 255,
+      "w": 37,
+      "h": 24,
+      "fill": "#84bce0",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 883,
+      "y": 272,
+      "text": "2",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "rect",
+      "x": 915.5,
+      "y": 255,
+      "w": 37,
+      "h": 24,
+      "fill": "#dc7b6f",
+      "stroke": null,
+      "lw": 0
+    },
+    {
+      "kind": "text",
+      "x": 934,
+      "y": 272,
+      "text": "5",
+      "size": 15,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 7.5
+    },
+    {
+      "kind": "text",
+      "x": 847,
+      "y": 304,
+      "text": "Joint delivery-day paths",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 172.95996093750003
+    },
+    {
+      "kind": "text",
+      "x": 847,
+      "y": 331,
+      "text": "S equally weighted scenarios",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 209.44335937500003
+    },
+    {
+      "kind": "text",
+      "x": 847,
+      "y": 353,
+      "text": "H delivery hours",
+      "size": 17,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 114.25195312500001
+    },
+    {
+      "kind": "line",
+      "x": 847,
+      "y": 368,
+      "xx": 847,
+      "yy": 411,
+      "color": "#111111",
+      "lw": 1,
+      "dash": false
+    },
+    {
+      "kind": "polygon",
+      "points": [
+        [
+          847,
+          411
+        ],
+        [
+          843.0,
+          403.0
+        ],
+        [
+          851.0,
+          403.0
+        ]
+      ],
+      "fill": "#111111"
+    },
+    {
+      "kind": "line",
+      "x": 500,
+      "y": 411,
+      "xx": 500,
+      "yy": 368,
+      "color": "#111111",
+      "lw": 1,
+      "dash": false
+    },
+    {
+      "kind": "polygon",
+      "points": [
+        [
+          500,
+          368
+        ],
+        [
+          504.0,
+          376.0
+        ],
+        [
+          496.0,
+          376.0
+        ]
+      ],
+      "fill": "#111111"
+    },
+    {
+      "kind": "rect",
+      "x": 487,
+      "y": 381,
+      "w": 26,
+      "h": 20,
+      "fill": "#ffffff",
+      "stroke": null,
+      "lw": 0.8
+    },
+    {
+      "kind": "text",
+      "x": 500,
+      "y": 397,
+      "text": "R",
+      "size": 19,
+      "anchor": "center",
+      "font": "JournalItalic",
+      "color": "#111111",
+      "width": 11.60595703125
+    },
+    {
+      "kind": "text",
+      "x": 28,
+      "y": 443,
+      "text": "d  Estimating and selecting dependence",
+      "size": 22,
+      "anchor": "left",
+      "font": "JournalBold",
+      "color": "#111111",
+      "width": 368.521484375
+    },
+    {
+      "kind": "line",
+      "x": 218,
+      "y": 457,
+      "xx": 218,
+      "yy": 572,
+      "color": "#111111",
+      "lw": 0.65,
+      "dash": false
+    },
+    {
+      "kind": "text",
+      "x": 30,
+      "y": 473,
+      "text": "Dependence models",
+      "size": 18,
+      "anchor": "left",
+      "font": "JournalBold",
+      "color": "#111111",
+      "width": 151.48828125000003
+    },
+    {
+      "kind": "text",
+      "x": 34,
+      "y": 503,
+      "text": "Independence",
+      "size": 19,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 105.49267578125
+    },
+    {
+      "kind": "text",
+      "x": 34,
+      "y": 532,
+      "text": "Price correlation",
+      "size": 19,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 126.0791015625
+    },
+    {
+      "kind": "text",
+      "x": 34,
+      "y": 561,
+      "text": "Error correlation",
+      "size": 19,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 127.12744140625
+    },
+    {
+      "kind": "text",
+      "x": 238,
+      "y": 473,
+      "text": "Selecting the correlation weight",
+      "size": 18,
+      "anchor": "left",
+      "font": "JournalBold",
+      "color": "#111111",
+      "width": 242.43750000000003
+    },
+    {
+      "kind": "text",
+      "x": 343.05390625,
+      "y": 502,
+      "text": "R(ω) = (1 − ω)I + ωR",
+      "size": 21,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 181.97607421875
+    },
+    {
+      "kind": "text",
+      "x": 525.02998046875,
+      "y": 507,
+      "text": "res",
+      "size": 13.65,
+      "anchor": "left",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 15.91611328125
+    },
+    {
+      "kind": "text",
+      "x": 442,
+      "y": 528,
+      "text": "Candidate weights   0 ≤ ω ≤ 1",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 214.57617187500003
+    },
+    {
+      "kind": "text",
+      "x": 442,
+      "y": 554,
+      "text": "Energy score or profit CRPS",
+      "size": 19,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 218.47216796875
+    },
+    {
+      "kind": "text",
+      "x": 442,
+      "y": 575,
+      "text": "Profit CRPS uses a common median-price schedule",
+      "size": 16,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 330.609375
+    },
+    {
+      "kind": "text",
+      "x": 336,
+      "y": 599,
+      "text": "Estimate correlations on earlier days and select ω on more recent days",
+      "size": 16,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 449.0234375
+    },
+    {
+      "kind": "text",
+      "x": 722,
+      "y": 443,
+      "text": "e  Operating consequences",
+      "size": 21,
+      "anchor": "left",
+      "font": "JournalBold",
+      "color": "#111111",
+      "width": 237.39843750000003
+    },
+    {
+      "kind": "text",
+      "x": 847,
+      "y": 479,
+      "text": "Fixed feasible dispatch",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 165.95507812500003
+    },
+    {
+      "kind": "text",
+      "x": 731,
+      "y": 510,
+      "text": "Same expected loss",
+      "size": 20,
+      "anchor": "left",
+      "font": "JournalBold",
+      "color": "#111111",
+      "width": 162.197265625
+    },
+    {
+      "kind": "text",
+      "x": 731,
+      "y": 539,
+      "text": "Loss CVaR may change",
+      "size": 19,
+      "anchor": "left",
+      "font": "JournalBold",
+      "color": "#111111",
+      "width": 193.70166015625
+    },
+    {
+      "kind": "line",
+      "x": 726,
+      "y": 554,
+      "xx": 967,
+      "yy": 554,
+      "color": "#111111",
+      "lw": 0.6,
+      "dash": false
+    },
+    {
+      "kind": "text",
+      "x": 847,
+      "y": 578,
+      "text": "λ = 0   Same optimal set",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 174.35742187500003
+    },
+    {
+      "kind": "text",
+      "x": 847,
+      "y": 601,
+      "text": "λ > 0   Risk-aware dispatch",
+      "size": 18,
+      "anchor": "center",
+      "font": "Journal",
+      "color": "#111111",
+      "width": 196.83105468750003
+    },
+    {
+      "kind": "line",
+      "x": 68,
+      "y": 175,
+      "xx": 68,
+      "yy": 328,
+      "color": "#555555",
+      "lw": 0.65,
+      "dash": false
+    },
+    {
+      "kind": "line",
+      "x": 68,
+      "y": 175,
+      "xx": 73,
+      "yy": 175,
+      "color": "#555555",
+      "lw": 0.65,
+      "dash": false
+    },
+    {
+      "kind": "line",
+      "x": 68,
+      "y": 328,
+      "xx": 73,
+      "yy": 328,
+      "color": "#555555",
+      "lw": 0.65,
+      "dash": false
+    },
+    {
+      "kind": "line",
+      "x": 263,
+      "y": 175,
+      "xx": 263,
+      "yy": 328,
+      "color": "#555555",
+      "lw": 0.65,
+      "dash": false
+    },
+    {
+      "kind": "line",
+      "x": 263,
+      "y": 175,
+      "xx": 258,
+      "yy": 175,
+      "color": "#555555",
+      "lw": 0.65,
+      "dash": false
+    },
+    {
+      "kind": "line",
+      "x": 263,
+      "y": 328,
+      "xx": 258,
+      "yy": 328,
+      "color": "#555555",
+      "lw": 0.65,
+      "dash": false
+    },
+    {
+      "kind": "line",
+      "x": 756,
+      "y": 127,
+      "xx": 756,
+      "yy": 280,
+      "color": "#555555",
+      "lw": 0.65,
+      "dash": false
+    },
+    {
+      "kind": "line",
+      "x": 756,
+      "y": 127,
+      "xx": 761,
+      "yy": 127,
+      "color": "#555555",
+      "lw": 0.65,
+      "dash": false
+    },
+    {
+      "kind": "line",
+      "x": 756,
+      "y": 280,
+      "xx": 761,
+      "yy": 280,
+      "color": "#555555",
+      "lw": 0.65,
+      "dash": false
+    },
+    {
+      "kind": "line",
+      "x": 959,
+      "y": 127,
+      "xx": 959,
+      "yy": 280,
+      "color": "#555555",
+      "lw": 0.65,
+      "dash": false
+    },
+    {
+      "kind": "line",
+      "x": 959,
+      "y": 127,
+      "xx": 954,
+      "yy": 127,
+      "color": "#555555",
+      "lw": 0.65,
+      "dash": false
+    },
+    {
+      "kind": "line",
+      "x": 959,
+      "y": 280,
+      "xx": 954,
+      "yy": 280,
+      "color": "#555555",
+      "lw": 0.65,
+      "dash": false
+    }
+  ]
+}

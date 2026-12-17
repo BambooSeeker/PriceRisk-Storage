@@ -75,8 +75,8 @@
     {
       "path": "code/dec_01/run_dec01.py",
       "original_sha256": "c4cc77943c08a00b1af3c68c8ec05a38979fd343708cab6ec895f51183e840c5",
-      "released_sha256": "c4cc77943c08a00b1af3c68c8ec05a38979fd343708cab6ec895f51183e840c5",
-      "modified": false
+      "released_sha256": "24a5c23ac37b72a52affa188758684a149d122bde40f635754a1a992bd37f6a0",
+      "modified": true
     },
     {
       "path": "code/dec_01/test_dec01.py",
@@ -237,8 +237,8 @@
     {
       "path": "code/mech_05/dependence.py",
       "original_sha256": "2fad2440175d8011c2e203287b4af481bb9bf064d48391079d4614358fac5df6",
-      "released_sha256": "2fad2440175d8011c2e203287b4af481bb9bf064d48391079d4614358fac5df6",
-      "modified": false
+      "released_sha256": "24ee63e60cc1cc980b3762ca88fdac700746171618bf208cec533d3b72f15802",
+      "modified": true
     },
     {
       "path": "code/mech_05/run_dependence_experiment.py",
@@ -255,8 +255,8 @@
     {
       "path": "code/mech_05/audit_existing_mechanisms.py",
       "original_sha256": "1477775781d4da1b0befd61a2c4c171511eaf4f1bebf92e410a989b444728ffa",
-      "released_sha256": "1477775781d4da1b0befd61a2c4c171511eaf4f1bebf92e410a989b444728ffa",
-      "modified": false
+      "released_sha256": "b6f2b683b4925834fc744a112619471cbcabcfad056599d22a4f47477cc4cb6d",
+      "modified": true
     },
     {
       "path": "code/mech_05/test_dependence.py",

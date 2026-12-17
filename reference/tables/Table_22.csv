@@ -1,8 +1,4 @@
-Market,Feature group,"Typical-day mean |SHAP|
-(EUR/MWh)","Tail-day mean |SHAP|
-(EUR/MWh)",Tail / typical,"Relative-share
-change (pp)","95% CI
-(pp)"
+Market,Feature group,Typical-day mean |SHAP| (EUR/MWh),Tail-day mean |SHAP| (EUR/MWh),Tail / typical,Relative-share change (pp),95% CI (pp)
 FR,historical price,25.79,31.22,1.21,-1.46,"[-10.96, 7.15]"
 FR,hour cycle,12.61,15.44,1.22,-0.41,"[-2.78, 1.98]"
 FR,residual load,10.97,13.23,1.21,0.30,"[-5.95, 7.07]"

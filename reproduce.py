@@ -24,20 +24,24 @@ def verify(out):
     import pandas as pd
     from table_audit import audit
     result=checksums()
-    a=audit()
+    a=audit(out)
     if a['mismatches']:raise AssertionError(a['mismatches'])
-    current=json.loads((ROOT/'reference/manuscript_tables.json').read_text())
-    for number,expected in a['expected'].items():
-        printed=current[str(number)][-len(expected):]
-        normalised=[]
-        for i,row in enumerate(expected):
-            row=list(row)
-            for col,value in a['percentage_display'].get(number,{}).get(i,{}).items():row[col]=value
-            row=[v.replace('Unrestricted attention','Unrestricted variable attention') for v in row]
-            if number==21:
-                row[1]={'carbon':'Carbon price','nuclear':'Nuclear availability','load':'Load forecast','reservoir':'Reservoir filling','gas':'Gas price','solar':'Solar forecast','wind':'Wind forecast'}[row[1]]
-            normalised.append(row)
-        assert sorted(normalised)==sorted(printed),(number,'Printed table differs from computed values')
+    import csv
+    current=json.loads((ROOT/'reference/manuscript_tables.json').read_text(encoding='utf-8'))
+    assert set(current)==set(map(str, range(1,23)))
+    multi={7,9,11,12,13,18,19}
+    for n in range(1,23):
+        rows=current[str(n)]
+        head=2 if n in multi else 1
+        labels=[' '.join(dict.fromkeys(col)) for col in zip(*rows[:head])]
+        with (ROOT/f'reference/tables/Table_{n:02}.csv').open(encoding='utf-8',newline='') as f:
+            exported=list(csv.reader(f))
+        assert exported==[labels,*rows[head:]],n
+        if n>=2:
+            assert a['tables'][n]==exported,n
+        if n>=3:
+            assert a['expected'][n]==rows[head:],(n,'Printed table differs from computed values')
+    result.update(tail_comparisons=a['tail_comparisons'],tail_intervals_positive=a['tail_intervals_positive'])
     result.update(tables_checked=a['tables_checked'],numeric_cells_checked=a['numeric_cells_checked'])
     source=ROOT/'reference/source-data'
     risk=pd.read_csv(source/'risk_daily_all_models.csv')
@@ -80,6 +84,7 @@ def verify(out):
     fields=['market','model','arm','risk_weight'];rows=[]
     for keys,g in dd.groupby(fields):
         rows.append(dict(zip(fields,keys),energy_score=g.energy_score.mean(),variogram_score=g.variogram_score.mean(),
+          projected_profit_crps=g.projected_profit_crps.mean(),
           mean_profit_eur_day=g.realised_profit_eur.mean(),p5_profit_eur_day=np.quantile(g.realised_profit_eur,.05)))
     rc=pd.DataFrame(rows);cols=[c for c in rc if c not in fields]
     np.testing.assert_allclose(rc.set_index(fields).sort_index()[cols],ds.set_index(fields).sort_index()[cols],rtol=1e-10,atol=1e-9)
@@ -108,6 +113,15 @@ def verify(out):
     totals=shap.groupby(keys).agg(value=('shap_eur_mwh','sum'),base=('baseline_eur_mwh','first'),pred=('prediction_eur_mwh','first'))
     np.testing.assert_allclose(totals.value+totals.base,totals.pred,atol=1e-8,rtol=0)
     result['shap_explanations_checked']=len(totals)
+    from article_checks import verify_extra
+    result.update(verify_extra(out,ds,shap))
+    import subprocess
+    subprocess.run([sys.executable,'-B',str(ROOT/'code/reproduce/verify_fig1.py'),str(out/'fig1')],check=True,
+                   stdout=subprocess.DEVNULL)
+    demonstration=json.loads((out/'fig1/traceability.json').read_text(encoding='utf-8'))
+    result['fig1_inputs']=len(demonstration['data'])
+    result['fig1_scenarios_checked']=sum(d['paths'] for d in demonstration['days'].values())
+    assert result['fig1_inputs']==11 and result['fig1_scenarios_checked']==7*365
     return result
 
 def replay(out):

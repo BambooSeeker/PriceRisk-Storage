@@ -1,8 +1,4 @@
-Market,"Capacity
-(GW)",Schedule,"Mean profit
-(kEUR/day)","P5 profit
-(kEUR/day)","Negative-profit
-days",Demand outside GBT training range (%)
+Market,Capacity (GW),Schedule,Mean profit (kEUR/day),P5 profit (kEUR/day),Negative-profit days,Demand outside GBT training range (%)
 FR,0.12,Price taking,7.82,1.53,4,2.20
 FR,0.12,Linear PQC,7.56,1.41,2,2.20
 FR,0.12,Nonlinear EPQC,7.56,1.41,2,2.20

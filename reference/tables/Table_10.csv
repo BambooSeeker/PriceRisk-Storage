@@ -1,7 +1,4 @@
-Market,Configuration,CVaR weight,"Mean profit
-(EUR/day)","P5 profit
-(EUR/day)",Negative-profit days,"Throughput
-(MWh/day)"
+Market,Configuration,CVaR weight,Mean profit (EUR/day),P5 profit (EUR/day),Negative-profit days,Throughput (MWh/day)
 FR,Full graph forecaster,0,59.58,3.78,11,3.62
 FR,Full graph forecaster,0.25,60.25,5.97,5,3.50
 FR,Full graph forecaster,0.5,60.59,6.78,5,3.43

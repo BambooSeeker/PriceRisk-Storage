@@ -10,7 +10,6 @@ import sys
 from dataclasses import asdict, dataclass
 from pathlib import Path
 
-import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 import scipy
@@ -178,6 +177,7 @@ def select_cases(daily: pd.DataFrame) -> dict[str, pd.Timestamp | None]:
 
 
 def plot_cases(hourly: pd.DataFrame, daily: pd.DataFrame, market: str, figure_dir: Path) -> list[str]:
+    import matplotlib.pyplot as plt
     plt.rcParams.update({
         "font.family": "serif", "font.serif": ["Times New Roman", "DejaVu Serif"],
         "font.size": 9, "axes.spines.top": False, "axes.spines.right": False,
@@ -299,6 +299,7 @@ def run_market(panel_path: Path, market: str, battery: Battery, output_dir: Path
 
 
 def main() -> None:
+    import matplotlib.pyplot as plt
     root = Path(__file__).resolve().parents[2]
     panel_path = root / "data" / "processed" / "rep_04" / "core_forecast_decision_panel.parquet"
     output_dir = root / "experiments" / "DEC-01-point-milp-oracle" / "results"

@@ -1,44 +1,44 @@
 {
   "2": [
     [
-      "Element",
+      "Setting",
       "Specification"
     ],
     [
-      "Markets and evaluation",
-      "France and Spain; local delivery days in 2023; 349 and 365 common decision days"
+      "Delivery days",
+      "France, 349 days (8,375 h) and Spain, 365 days (8,760 h)"
     ],
     [
-      "Forecast information",
-      "168-h price history; day-ahead load, wind, solar, scheduled exchange, residual load and calendar variables"
+      "History and delivery",
+      "W = 168 h of price history and H = 23, 24 or 25 local delivery hours"
     ],
     [
-      "Forecast methods",
-      "TFT; PatchTST; iTransformer; Chronos-2 LoRA; Graph-TailSHAPformer"
+      "Forecast inputs",
+      "Load, wind and solar forecasts, scheduled net exports and calendar variables. Graph-TailSHAPformer also uses forecast residual load."
     ],
     [
-      "Forecast target",
-      "Local day-ahead price trajectory with 23, 24 or 25 delivery periods"
+      "Hourly prices",
+      "Quantiles at 0.10, 0.50 and 0.90, central coverage C = 80% and S = 365 price trajectories per day"
     ],
     [
-      "Probabilistic output",
-      "q10, q50 and q90; validation-month conformal interval calibration"
+      "Single battery",
+      "P = 1 MW, E = 1 MWh, η_c = η_d = 0.95, κ = 5 EUR/MWh and e_0 = 0 MWh"
     ],
     [
-      "Price-taking storage",
-      "1 MW/1 MWh; 0.95 charge/discharge efficiency; 5 EUR/MWh throughput cost; terminal SOC fixed"
+      "Risk preferences",
+      "Loss CVaR at α = 0.95 with λ = 0, 0.25, 0.5 or 1 for each forecaster"
     ],
     [
-      "Price-maker portfolios",
-      "120 MW to 4 GW; one-hour energy capacity; 20 demand-error scenarios; linear PQC and nonlinear EPQC"
+      "Capacity comparison",
+      "0.12, 1, 1.5, 2 and 4 GW at one-hour duration, with 20 residual demand scenarios per day"
     ],
     [
-      "Joint risk-feedback",
-      "2 GW/2 GWh; 365 fixed-marginal price scenarios; risk weights 0 and 0.5; exclusive operating modes; two settlement responses"
+      "Joint comparison",
+      "2 GW and 2 GWh, S = 365 price trajectories per day, λ = 0 or 0.5 and mutually exclusive charging and discharging"
     ],
     [
-      "Mechanism view",
-      "Schreyer concurrent market and ERA5 variables; Linear SCM, GBT and Shapley Flow"
+      "Portfolio settlement",
+      "Observed prices adjusted for net injection using the EPQC or a separately fitted monotone GBT model"
     ]
   ],
   "3": [
@@ -47,40 +47,10 @@
       "Forecast method",
       "MAE",
       "RMSE",
-      "Pinball\nloss",
-      "PICP80",
-      "Interval\nwidth",
-      "Interval\nscore"
-    ],
-    [
-      "FR",
-      "TFT",
-      "14.83",
-      "20.42",
-      "4.90",
-      "0.812",
-      "49.3",
-      "72.84"
-    ],
-    [
-      "FR",
-      "PatchTST",
-      "17.41",
-      "23.97",
-      "5.66",
-      "0.748",
-      "49.0",
-      "82.85"
-    ],
-    [
-      "FR",
-      "iTransformer",
-      "16.36",
-      "22.15",
-      "5.39",
-      "0.791",
-      "52.0",
-      "79.89"
+      "Pinball loss",
+      "PICP80 (%)",
+      "Interval width",
+      "Interval score"
     ],
     [
       "FR",
@@ -88,9 +58,39 @@
       "14.42",
       "20.26",
       "4.68",
-      "0.820",
+      "82.0",
       "47.1",
       "68.38"
+    ],
+    [
+      "FR",
+      "TFT",
+      "14.83",
+      "20.42",
+      "4.90",
+      "81.2",
+      "49.3",
+      "72.84"
+    ],
+    [
+      "FR",
+      "iTransformer",
+      "16.36",
+      "22.15",
+      "5.39",
+      "79.1",
+      "52.0",
+      "79.89"
+    ],
+    [
+      "FR",
+      "PatchTST",
+      "17.41",
+      "23.97",
+      "5.66",
+      "74.8",
+      "49.0",
+      "82.85"
     ],
     [
       "FR",
@@ -98,39 +98,9 @@
       "17.93",
       "23.88",
       "5.80",
-      "0.735",
+      "73.5",
       "49.5",
       "84.32"
-    ],
-    [
-      "ES",
-      "TFT",
-      "13.60",
-      "18.92",
-      "4.55",
-      "0.836",
-      "48.7",
-      "68.42"
-    ],
-    [
-      "ES",
-      "PatchTST",
-      "15.62",
-      "21.55",
-      "5.10",
-      "0.759",
-      "48.4",
-      "74.92"
-    ],
-    [
-      "ES",
-      "iTransformer",
-      "14.22",
-      "19.32",
-      "4.65",
-      "0.780",
-      "45.4",
-      "68.55"
     ],
     [
       "ES",
@@ -138,9 +108,29 @@
       "12.94",
       "18.66",
       "4.25",
-      "0.810",
+      "81.0",
       "42.0",
       "62.67"
+    ],
+    [
+      "ES",
+      "TFT",
+      "13.60",
+      "18.92",
+      "4.55",
+      "83.6",
+      "48.7",
+      "68.42"
+    ],
+    [
+      "ES",
+      "iTransformer",
+      "14.22",
+      "19.32",
+      "4.65",
+      "78.0",
+      "45.4",
+      "68.55"
     ],
     [
       "ES",
@@ -148,86 +138,96 @@
       "14.63",
       "19.58",
       "4.80",
-      "0.768",
+      "76.8",
       "46.7",
       "70.87"
+    ],
+    [
+      "ES",
+      "PatchTST",
+      "15.62",
+      "21.55",
+      "5.10",
+      "75.9",
+      "48.4",
+      "74.92"
     ]
   ],
   "4": [
     [
       "Market",
       "Forecast method",
-      "Below lower endpoint",
-      "Above upper endpoint"
-    ],
-    [
-      "FR",
-      "TFT",
-      "0.087",
-      "0.101"
-    ],
-    [
-      "FR",
-      "PatchTST",
-      "0.122",
-      "0.130"
-    ],
-    [
-      "FR",
-      "iTransformer",
-      "0.101",
-      "0.108"
+      "Lower-tail exceedance (%)",
+      "Upper-tail exceedance (%)"
     ],
     [
       "FR",
       "Chronos-2 LoRA",
-      "0.102",
-      "0.077"
+      "10.2",
+      "7.7"
+    ],
+    [
+      "FR",
+      "TFT",
+      "8.7",
+      "10.1"
+    ],
+    [
+      "FR",
+      "iTransformer",
+      "10.1",
+      "10.8"
+    ],
+    [
+      "FR",
+      "PatchTST",
+      "12.2",
+      "13.0"
     ],
     [
       "FR",
       "Graph-TailSHAPformer",
-      "0.161",
-      "0.104"
-    ],
-    [
-      "ES",
-      "TFT",
-      "0.094",
-      "0.070"
-    ],
-    [
-      "ES",
-      "PatchTST",
-      "0.111",
-      "0.130"
-    ],
-    [
-      "ES",
-      "iTransformer",
-      "0.123",
-      "0.097"
+      "16.1",
+      "10.4"
     ],
     [
       "ES",
       "Chronos-2 LoRA",
-      "0.102",
-      "0.088"
+      "10.2",
+      "8.8"
+    ],
+    [
+      "ES",
+      "TFT",
+      "9.4",
+      "7.0"
+    ],
+    [
+      "ES",
+      "iTransformer",
+      "12.3",
+      "9.7"
     ],
     [
       "ES",
       "Graph-TailSHAPformer",
-      "0.112",
-      "0.120"
+      "11.2",
+      "12.0"
+    ],
+    [
+      "ES",
+      "PatchTST",
+      "11.1",
+      "13.0"
     ]
   ],
   "5": [
     [
       "Market",
       "Forecast method",
-      "Profit\n(EUR/day)",
-      "P5\n(EUR/day)",
-      "Regret\n(EUR/day)",
+      "Mean profit (EUR/day)",
+      "P5 profit (EUR/day)",
+      "Regret (EUR/day)",
       "Negative-profit days"
     ],
     [
@@ -288,19 +288,19 @@
     ],
     [
       "ES",
-      "PatchTST",
-      "51.99",
-      "5.68",
-      "11.02",
-      "12"
-    ],
-    [
-      "ES",
       "iTransformer",
       "52.43",
       "6.76",
       "10.58",
       "8"
+    ],
+    [
+      "ES",
+      "PatchTST",
+      "51.99",
+      "5.68",
+      "11.02",
+      "12"
     ],
     [
       "ES",
@@ -315,11 +315,47 @@
     [
       "Market",
       "Forecast method",
-      "CVaR\nweight",
-      "Mean profit\n(EUR/day)",
-      "P5 profit\n(EUR/day)",
-      "Negative-profit\ndays",
-      "Throughput\n(MWh/day)"
+      "CVaR weight",
+      "Mean profit (EUR/day)",
+      "P5 profit (EUR/day)",
+      "Negative-profit days",
+      "Throughput (MWh/day)"
+    ],
+    [
+      "FR",
+      "Chronos-2 LoRA",
+      "0",
+      "66.84",
+      "14.20",
+      "3",
+      "3.34"
+    ],
+    [
+      "FR",
+      "Chronos-2 LoRA",
+      "0.25",
+      "66.27",
+      "13.79",
+      "2",
+      "3.23"
+    ],
+    [
+      "FR",
+      "Chronos-2 LoRA",
+      "0.5",
+      "65.81",
+      "14.32",
+      "3",
+      "3.17"
+    ],
+    [
+      "FR",
+      "Chronos-2 LoRA",
+      "1",
+      "64.79",
+      "12.20",
+      "3",
+      "3.09"
     ],
     [
       "FR",
@@ -431,42 +467,6 @@
     ],
     [
       "FR",
-      "Chronos-2 LoRA",
-      "0",
-      "66.84",
-      "14.20",
-      "3",
-      "3.34"
-    ],
-    [
-      "FR",
-      "Chronos-2 LoRA",
-      "0.25",
-      "66.27",
-      "13.79",
-      "2",
-      "3.23"
-    ],
-    [
-      "FR",
-      "Chronos-2 LoRA",
-      "0.5",
-      "65.81",
-      "14.32",
-      "3",
-      "3.17"
-    ],
-    [
-      "FR",
-      "Chronos-2 LoRA",
-      "1",
-      "64.79",
-      "12.20",
-      "3",
-      "3.09"
-    ],
-    [
-      "FR",
       "Graph-TailSHAPformer",
       "0",
       "60.95",
@@ -500,6 +500,42 @@
       "10.02",
       "6",
       "3.31"
+    ],
+    [
+      "ES",
+      "Chronos-2 LoRA",
+      "0",
+      "53.41",
+      "6.75",
+      "9",
+      "3.02"
+    ],
+    [
+      "ES",
+      "Chronos-2 LoRA",
+      "0.25",
+      "52.83",
+      "7.29",
+      "9",
+      "2.95"
+    ],
+    [
+      "ES",
+      "Chronos-2 LoRA",
+      "0.5",
+      "52.30",
+      "5.05",
+      "8",
+      "2.86"
+    ],
+    [
+      "ES",
+      "Chronos-2 LoRA",
+      "1",
+      "51.34",
+      "3.69",
+      "7",
+      "2.77"
     ],
     [
       "ES",
@@ -539,42 +575,6 @@
     ],
     [
       "ES",
-      "PatchTST",
-      "0",
-      "51.99",
-      "5.68",
-      "12",
-      "3.29"
-    ],
-    [
-      "ES",
-      "PatchTST",
-      "0.25",
-      "52.07",
-      "7.33",
-      "12",
-      "3.12"
-    ],
-    [
-      "ES",
-      "PatchTST",
-      "0.5",
-      "51.57",
-      "4.13",
-      "10",
-      "3.02"
-    ],
-    [
-      "ES",
-      "PatchTST",
-      "1",
-      "50.93",
-      "0.00",
-      "9",
-      "2.92"
-    ],
-    [
-      "ES",
       "iTransformer",
       "0",
       "52.43",
@@ -611,39 +611,39 @@
     ],
     [
       "ES",
-      "Chronos-2 LoRA",
+      "PatchTST",
       "0",
-      "53.41",
-      "6.75",
-      "9",
+      "51.99",
+      "5.68",
+      "12",
+      "3.29"
+    ],
+    [
+      "ES",
+      "PatchTST",
+      "0.25",
+      "52.07",
+      "7.33",
+      "12",
+      "3.12"
+    ],
+    [
+      "ES",
+      "PatchTST",
+      "0.5",
+      "51.57",
+      "4.13",
+      "10",
       "3.02"
     ],
     [
       "ES",
-      "Chronos-2 LoRA",
-      "0.25",
-      "52.83",
-      "7.29",
-      "9",
-      "2.95"
-    ],
-    [
-      "ES",
-      "Chronos-2 LoRA",
-      "0.5",
-      "52.30",
-      "5.05",
-      "8",
-      "2.86"
-    ],
-    [
-      "ES",
-      "Chronos-2 LoRA",
+      "PatchTST",
       "1",
-      "51.34",
-      "3.69",
-      "7",
-      "2.77"
+      "50.93",
+      "0.00",
+      "9",
+      "2.92"
     ],
     [
       "ES",
@@ -686,11 +686,38 @@
     [
       "Market",
       "Forecast method",
-      "CVaR\nweight",
-      "Mean change\n(EUR/day)",
-      "95% CI\n(EUR/day)",
-      "P5 change\n(EUR/day)",
-      "95% CI\n(EUR/day)"
+      "CVaR weight",
+      "Mean-profit change (EUR/day) Estimate",
+      "Mean-profit change (EUR/day) 95% CI",
+      "P5 change (EUR/day) Estimate",
+      "P5 change (EUR/day) 95% CI"
+    ],
+    [
+      "FR",
+      "Chronos-2 LoRA",
+      "0.25",
+      "-0.57",
+      "[-1.01, -0.12]",
+      "-0.40",
+      "[-4.13, 2.51]"
+    ],
+    [
+      "FR",
+      "Chronos-2 LoRA",
+      "0.5",
+      "-1.02",
+      "[-1.63, -0.43]",
+      "0.12",
+      "[-5.35, 2.64]"
+    ],
+    [
+      "FR",
+      "Chronos-2 LoRA",
+      "1",
+      "-2.05",
+      "[-2.98, -1.20]",
+      "-2.00",
+      "[-9.43, 0.62]"
     ],
     [
       "FR",
@@ -775,33 +802,6 @@
     ],
     [
       "FR",
-      "Chronos-2 LoRA",
-      "0.25",
-      "-0.57",
-      "[-1.01, -0.12]",
-      "-0.40",
-      "[-4.13, 2.51]"
-    ],
-    [
-      "FR",
-      "Chronos-2 LoRA",
-      "0.5",
-      "-1.02",
-      "[-1.63, -0.43]",
-      "0.12",
-      "[-5.35, 2.64]"
-    ],
-    [
-      "FR",
-      "Chronos-2 LoRA",
-      "1",
-      "-2.05",
-      "[-2.98, -1.20]",
-      "-2.00",
-      "[-9.43, 0.62]"
-    ],
-    [
-      "FR",
       "Graph-TailSHAPformer",
       "0.25",
       "0.26",
@@ -826,6 +826,33 @@
       "[-1.61, 0.14]",
       "2.66",
       "[-0.84, 6.40]"
+    ],
+    [
+      "ES",
+      "Chronos-2 LoRA",
+      "0.25",
+      "-0.58",
+      "[-0.97, -0.22]",
+      "0.54",
+      "[-0.81, 2.58]"
+    ],
+    [
+      "ES",
+      "Chronos-2 LoRA",
+      "0.5",
+      "-1.11",
+      "[-1.69, -0.58]",
+      "-1.69",
+      "[-4.69, 2.52]"
+    ],
+    [
+      "ES",
+      "Chronos-2 LoRA",
+      "1",
+      "-2.08",
+      "[-2.90, -1.30]",
+      "-3.06",
+      "[-6.66, 1.92]"
     ],
     [
       "ES",
@@ -856,33 +883,6 @@
     ],
     [
       "ES",
-      "PatchTST",
-      "0.25",
-      "0.08",
-      "[-0.35, 0.51]",
-      "1.65",
-      "[-1.40, 4.48]"
-    ],
-    [
-      "ES",
-      "PatchTST",
-      "0.5",
-      "-0.42",
-      "[-1.07, 0.15]",
-      "-1.55",
-      "[-7.33, 2.74]"
-    ],
-    [
-      "ES",
-      "PatchTST",
-      "1",
-      "-1.06",
-      "[-2.07, -0.20]",
-      "-5.68",
-      "[-10.64, 2.52]"
-    ],
-    [
-      "ES",
       "iTransformer",
       "0.25",
       "-1.04",
@@ -910,30 +910,30 @@
     ],
     [
       "ES",
-      "Chronos-2 LoRA",
+      "PatchTST",
       "0.25",
-      "-0.58",
-      "[-0.97, -0.22]",
-      "0.54",
-      "[-0.81, 2.58]"
+      "0.08",
+      "[-0.35, 0.51]",
+      "1.65",
+      "[-1.40, 4.48]"
     ],
     [
       "ES",
-      "Chronos-2 LoRA",
+      "PatchTST",
       "0.5",
-      "-1.11",
-      "[-1.69, -0.58]",
-      "-1.69",
-      "[-4.69, 2.52]"
+      "-0.42",
+      "[-1.07, 0.15]",
+      "-1.55",
+      "[-7.33, 2.74]"
     ],
     [
       "ES",
-      "Chronos-2 LoRA",
+      "PatchTST",
       "1",
-      "-2.08",
-      "[-2.90, -1.30]",
-      "-3.06",
-      "[-6.66, 1.92]"
+      "-1.06",
+      "[-2.07, -0.20]",
+      "-5.68",
+      "[-10.64, 2.52]"
     ],
     [
       "ES",
@@ -967,9 +967,9 @@
     [
       "Market",
       "Component configuration",
-      "MAE\n(EUR/MWh)",
-      "Pinball loss\n(EUR/MWh)",
-      "Interval score\n(EUR/MWh)"
+      "MAE (EUR/MWh)",
+      "Pinball loss (EUR/MWh)",
+      "Interval score (EUR/MWh)"
     ],
     [
       "FR",
@@ -1018,16 +1018,16 @@
     [
       "Market",
       "Configuration",
-      "MAE change",
-      "MAE 95% CI",
-      "Pinball change",
-      "Pinball 95% CI",
-      "Interval-score change",
-      "Interval-score 95% CI"
+      "MAE change Δ",
+      "MAE change 95% CI",
+      "Pinball change Δ",
+      "Pinball change 95% CI",
+      "Interval-score change Δ",
+      "Interval-score change 95% CI"
     ],
     [
       "FR",
-      "Unrestricted attention",
+      "Unrestricted variable attention",
       "0.116",
       "[-0.28, 0.52]",
       "0.043",
@@ -1047,7 +1047,7 @@
     ],
     [
       "ES",
-      "Unrestricted attention",
+      "Unrestricted variable attention",
       "-0.116",
       "[-0.81, 0.56]",
       "0.006",
@@ -1071,10 +1071,10 @@
       "Market",
       "Configuration",
       "CVaR weight",
-      "Mean profit\n(EUR/day)",
-      "P5 profit\n(EUR/day)",
+      "Mean profit (EUR/day)",
+      "P5 profit (EUR/day)",
       "Negative-profit days",
-      "Throughput\n(MWh/day)"
+      "Throughput (MWh/day)"
     ],
     [
       "FR",
@@ -1114,7 +1114,7 @@
     ],
     [
       "FR",
-      "Unrestricted attention",
+      "Unrestricted variable attention",
       "0",
       "58.52",
       "8.66",
@@ -1123,7 +1123,7 @@
     ],
     [
       "FR",
-      "Unrestricted attention",
+      "Unrestricted variable attention",
       "0.25",
       "59.03",
       "10.97",
@@ -1132,7 +1132,7 @@
     ],
     [
       "FR",
-      "Unrestricted attention",
+      "Unrestricted variable attention",
       "0.5",
       "59.25",
       "11.27",
@@ -1141,7 +1141,7 @@
     ],
     [
       "FR",
-      "Unrestricted attention",
+      "Unrestricted variable attention",
       "1",
       "59.18",
       "11.60",
@@ -1222,7 +1222,7 @@
     ],
     [
       "ES",
-      "Unrestricted attention",
+      "Unrestricted variable attention",
       "0",
       "47.54",
       "-2.27",
@@ -1231,7 +1231,7 @@
     ],
     [
       "ES",
-      "Unrestricted attention",
+      "Unrestricted variable attention",
       "0.25",
       "48.20",
       "1.18",
@@ -1240,7 +1240,7 @@
     ],
     [
       "ES",
-      "Unrestricted attention",
+      "Unrestricted variable attention",
       "0.5",
       "48.42",
       "1.81",
@@ -1249,7 +1249,7 @@
     ],
     [
       "ES",
-      "Unrestricted attention",
+      "Unrestricted variable attention",
       "1",
       "48.45",
       "1.34",
@@ -1298,19 +1298,46 @@
       "Market",
       "Configuration",
       "CVaR weight",
-      "Mean change\n(EUR/day)",
-      "95% CI\n(EUR/day)",
-      "P5 change\n(EUR/day)",
-      "95% CI\n(EUR/day)"
+      "Mean-profit change (EUR/day) Estimate",
+      "Mean-profit change (EUR/day) 95% CI",
+      "P5 change (EUR/day) Estimate",
+      "P5 change (EUR/day) 95% CI"
     ],
     [
       "FR",
-      "Unrestricted attention",
+      "Unrestricted variable attention",
       "0",
       "-1.06",
       "[-3.00, 0.85]",
       "4.88",
       "[-1.96, 9.82]"
+    ],
+    [
+      "FR",
+      "Unrestricted variable attention",
+      "0.25",
+      "-1.23",
+      "[-2.92, 0.44]",
+      "5.01",
+      "[2.36, 8.74]"
+    ],
+    [
+      "FR",
+      "Unrestricted variable attention",
+      "0.5",
+      "-1.34",
+      "[-2.74, 0.05]",
+      "4.49",
+      "[1.07, 7.55]"
+    ],
+    [
+      "FR",
+      "Unrestricted variable attention",
+      "1",
+      "-1.26",
+      "[-2.44, -0.04]",
+      "4.34",
+      "[0.43, 6.23]"
     ],
     [
       "FR",
@@ -1323,30 +1350,12 @@
     ],
     [
       "FR",
-      "Unrestricted attention",
-      "0.25",
-      "-1.23",
-      "[-2.92, 0.44]",
-      "5.01",
-      "[2.36, 8.74]"
-    ],
-    [
-      "FR",
       "Unweighted pinball",
       "0.25",
       "-0.20",
       "[-2.08, 1.70]",
       "0.21",
       "[-6.67, 6.75]"
-    ],
-    [
-      "FR",
-      "Unrestricted attention",
-      "0.5",
-      "-1.34",
-      "[-2.74, 0.05]",
-      "4.49",
-      "[1.07, 7.55]"
     ],
     [
       "FR",
@@ -1359,15 +1368,6 @@
     ],
     [
       "FR",
-      "Unrestricted attention",
-      "1",
-      "-1.26",
-      "[-2.44, -0.04]",
-      "4.34",
-      "[0.43, 6.23]"
-    ],
-    [
-      "FR",
       "Unweighted pinball",
       "1",
       "-0.68",
@@ -1377,12 +1377,39 @@
     ],
     [
       "ES",
-      "Unrestricted attention",
+      "Unrestricted variable attention",
       "0",
       "-0.19",
       "[-1.78, 1.30]",
       "-5.61",
       "[-10.38, 0.36]"
+    ],
+    [
+      "ES",
+      "Unrestricted variable attention",
+      "0.25",
+      "-0.20",
+      "[-1.60, 1.13]",
+      "-2.36",
+      "[-9.05, 1.23]"
+    ],
+    [
+      "ES",
+      "Unrestricted variable attention",
+      "0.5",
+      "-0.29",
+      "[-1.54, 0.94]",
+      "-2.97",
+      "[-7.52, 1.04]"
+    ],
+    [
+      "ES",
+      "Unrestricted variable attention",
+      "1",
+      "-0.29",
+      "[-1.41, 0.82]",
+      "-3.35",
+      "[-8.24, 0.28]"
     ],
     [
       "ES",
@@ -1395,15 +1422,6 @@
     ],
     [
       "ES",
-      "Unrestricted attention",
-      "0.25",
-      "-0.20",
-      "[-1.60, 1.13]",
-      "-2.36",
-      "[-9.05, 1.23]"
-    ],
-    [
-      "ES",
       "Unweighted pinball",
       "0.25",
       "2.80",
@@ -1413,30 +1431,12 @@
     ],
     [
       "ES",
-      "Unrestricted attention",
-      "0.5",
-      "-0.29",
-      "[-1.54, 0.94]",
-      "-2.97",
-      "[-7.52, 1.04]"
-    ],
-    [
-      "ES",
       "Unweighted pinball",
       "0.5",
       "2.48",
       "[0.89, 4.19]",
       "0.84",
       "[-3.03, 4.81]"
-    ],
-    [
-      "ES",
-      "Unrestricted attention",
-      "1",
-      "-0.29",
-      "[-1.41, 0.82]",
-      "-3.35",
-      "[-8.24, 0.28]"
     ],
     [
       "ES",
@@ -1451,12 +1451,13 @@
   "12": [
     [
       "Market",
-      "Forecast source",
+      "Forecaster",
       "Dependence",
-      "Energy\nScore",
-      "Variogram\nScore",
-      "Mean profit\n(EUR/day)",
-      "P5 profit\n(EUR/day)"
+      "Price scores (EUR/MWh) Energy",
+      "Price scores (EUR/MWh) Variogram",
+      "Profit CRPS (EUR/day)",
+      "Realised profit (EUR/day) Mean",
+      "Realised profit (EUR/day) P5"
     ],
     [
       "FR",
@@ -1464,33 +1465,37 @@
       "Independent",
       "12.981",
       "3.586",
+      "17.202",
       "62.67",
       "7.60"
     ],
     [
       "FR",
       "Chronos-2 LoRA",
-      "Historical",
+      "Historical prices",
       "12.690",
       "2.319",
+      "17.614",
       "65.78",
       "12.83"
     ],
     [
       "FR",
       "Chronos-2 LoRA",
-      "Residual",
+      "Forecast errors",
       "12.593",
       "2.284",
+      "17.065",
       "65.80",
       "13.25"
     ],
     [
       "FR",
       "Chronos-2 LoRA",
-      "Energy-score selection",
+      "Energy score selection",
       "12.595",
       "2.298",
+      "17.061",
       "65.72",
       "13.25"
     ],
@@ -1500,6 +1505,7 @@
       "Profit CRPS selection",
       "12.733",
       "2.806",
+      "17.052",
       "64.60",
       "9.56"
     ],
@@ -1509,33 +1515,37 @@
       "Independent",
       "13.339",
       "3.906",
+      "20.848",
       "61.25",
       "10.57"
     ],
     [
       "FR",
       "TFT",
-      "Historical",
+      "Historical prices",
       "13.131",
       "2.617",
+      "21.466",
       "64.10",
       "9.52"
     ],
     [
       "FR",
       "TFT",
-      "Residual",
+      "Forecast errors",
       "13.037",
       "2.618",
+      "20.534",
       "63.73",
       "10.98"
     ],
     [
       "FR",
       "TFT",
-      "Energy-score selection",
+      "Energy score selection",
       "13.038",
       "2.629",
+      "20.540",
       "63.64",
       "10.98"
     ],
@@ -1545,6 +1555,7 @@
       "Profit CRPS selection",
       "13.110",
       "2.978",
+      "20.507",
       "62.92",
       "11.37"
     ],
@@ -1554,33 +1565,37 @@
       "Independent",
       "15.138",
       "4.317",
+      "22.757",
       "60.16",
       "9.31"
     ],
     [
       "FR",
       "Graph-TailSHAPformer",
-      "Historical",
+      "Historical prices",
       "14.813",
       "2.893",
+      "24.637",
       "60.39",
       "8.07"
     ],
     [
       "FR",
       "Graph-TailSHAPformer",
-      "Residual",
+      "Forecast errors",
       "14.742",
       "2.995",
+      "23.165",
       "60.61",
       "6.20"
     ],
     [
       "FR",
       "Graph-TailSHAPformer",
-      "Energy-score selection",
+      "Energy score selection",
       "14.743",
       "3.056",
+      "23.046",
       "60.88",
       "7.30"
     ],
@@ -1590,6 +1605,7 @@
       "Profit CRPS selection",
       "14.952",
       "3.725",
+      "22.944",
       "60.23",
       "6.96"
     ],
@@ -1599,33 +1615,37 @@
       "Independent",
       "11.746",
       "3.899",
+      "14.921",
       "49.44",
       "3.05"
     ],
     [
       "ES",
       "Chronos-2 LoRA",
-      "Historical",
+      "Historical prices",
       "11.515",
       "2.407",
+      "15.386",
       "52.38",
       "4.24"
     ],
     [
       "ES",
       "Chronos-2 LoRA",
-      "Residual",
+      "Forecast errors",
       "11.427",
       "2.401",
+      "14.783",
       "51.76",
       "3.93"
     ],
     [
       "ES",
       "Chronos-2 LoRA",
-      "Energy-score selection",
+      "Energy score selection",
       "11.428",
       "2.424",
+      "14.780",
       "51.80",
       "3.93"
     ],
@@ -1635,6 +1655,7 @@
       "Profit CRPS selection",
       "11.551",
       "2.991",
+      "14.887",
       "50.87",
       "2.93"
     ],
@@ -1644,33 +1665,37 @@
       "Independent",
       "12.326",
       "4.770",
+      "18.818",
       "50.01",
       "8.74"
     ],
     [
       "ES",
       "TFT",
-      "Historical",
+      "Historical prices",
       "12.063",
       "2.796",
+      "19.762",
       "52.49",
       "8.91"
     ],
     [
       "ES",
       "TFT",
-      "Residual",
+      "Forecast errors",
       "12.006",
       "2.825",
+      "18.923",
       "52.08",
       "8.36"
     ],
     [
       "ES",
       "TFT",
-      "Energy-score selection",
+      "Energy score selection",
       "12.034",
       "3.004",
+      "18.956",
       "51.96",
       "8.36"
     ],
@@ -1680,6 +1705,7 @@
       "Profit CRPS selection",
       "12.131",
       "3.719",
+      "18.981",
       "51.28",
       "7.99"
     ],
@@ -1689,33 +1715,37 @@
       "Independent",
       "13.388",
       "4.691",
+      "21.344",
       "48.80",
       "7.20"
     ],
     [
       "ES",
       "Graph-TailSHAPformer",
-      "Historical",
+      "Historical prices",
       "13.134",
       "3.062",
+      "24.187",
       "48.83",
       "5.42"
     ],
     [
       "ES",
       "Graph-TailSHAPformer",
-      "Residual",
+      "Forecast errors",
       "13.065",
       "3.144",
+      "22.202",
       "48.06",
       "3.93"
     ],
     [
       "ES",
       "Graph-TailSHAPformer",
-      "Energy-score selection",
+      "Energy score selection",
       "13.072",
       "3.283",
+      "22.063",
       "48.37",
       "5.24"
     ],
@@ -1725,6 +1755,7 @@
       "Profit CRPS selection",
       "13.234",
       "3.996",
+      "21.572",
       "48.63",
       "6.02"
     ]
@@ -1732,12 +1763,12 @@
   "13": [
     [
       "Market",
-      "Capacity\n(GW)",
-      "EPQC-response gain\n(kEUR/day)",
-      "EPQC-response gain\n(%)",
-      "GBT-response gain\n(kEUR/day)",
-      "GBT-response gain\n(%)",
-      "GBT-response 95% CI\n(kEUR/day)"
+      "Capacity (GW)",
+      "Gain: EPQC settlement kEUR/day",
+      "Gain: EPQC settlement %",
+      "Gain: GBT settlement kEUR/day",
+      "Gain: GBT settlement %",
+      "Gain: GBT settlement 95% CI (kEUR/day)"
     ],
     [
       "FR",
@@ -1833,11 +1864,11 @@
   "14": [
     [
       "Market",
-      "Capacity\n(GW)",
-      "Mean-gain 95% CI\n(kEUR/day)",
-      "Price-taker P5\n(kEUR/day)",
-      "EPQC P5\n(kEUR/day)",
-      "Positive-gain day share"
+      "Capacity (GW)",
+      "Mean-gain 95% CI (kEUR/day)",
+      "Price-taker P5 (kEUR/day)",
+      "EPQC P5 (kEUR/day)",
+      "Positive-gain days (%)"
     ],
     [
       "FR",
@@ -1845,7 +1876,7 @@
       "[-0.39, -0.16]",
       "1.46",
       "1.39",
-      "0.390"
+      "39.0"
     ],
     [
       "FR",
@@ -1853,7 +1884,7 @@
       "[-1.60, 0.19]",
       "5.81",
       "7.45",
-      "0.487"
+      "48.7"
     ],
     [
       "FR",
@@ -1861,7 +1892,7 @@
       "[-0.27, 2.57]",
       "3.34",
       "9.77",
-      "0.550"
+      "55.0"
     ],
     [
       "FR",
@@ -1869,7 +1900,7 @@
       "[2.76, 6.94]",
       "-5.62",
       "9.77",
-      "0.610"
+      "61.0"
     ],
     [
       "FR",
@@ -1877,7 +1908,7 @@
       "[35.02, 50.32]",
       "-79.06",
       "2.70",
-      "0.742"
+      "74.2"
     ],
     [
       "ES",
@@ -1885,7 +1916,7 @@
       "[-0.73, -0.45]",
       "0.70",
       "-0.38",
-      "0.310"
+      "31.0"
     ],
     [
       "ES",
@@ -1893,7 +1924,7 @@
       "[-2.13, 0.32]",
       "-3.64",
       "-4.22",
-      "0.532"
+      "53.2"
     ],
     [
       "ES",
@@ -1901,7 +1932,7 @@
       "[1.79, 5.88]",
       "-16.38",
       "-6.57",
-      "0.668"
+      "66.8"
     ],
     [
       "ES",
@@ -1909,7 +1940,7 @@
       "[9.33, 15.66]",
       "-32.91",
       "-9.87",
-      "0.745"
+      "74.5"
     ],
     [
       "ES",
@@ -1917,18 +1948,18 @@
       "[80.51, 101.81]",
       "-218.31",
       "-32.55",
-      "0.879"
+      "87.9"
     ]
   ],
   "15": [
     [
       "Market",
-      "Capacity\n(GW)",
+      "Capacity (GW)",
       "Schedule",
-      "Mean profit\n(kEUR/day)",
-      "P5 profit\n(kEUR/day)",
+      "Mean profit (kEUR/day)",
+      "P5 profit (kEUR/day)",
       "Negative-profit days",
-      "Shifted demand outside range\n(%)"
+      "Demand outside GBT training range (%)"
     ],
     [
       "FR",
@@ -2207,8 +2238,8 @@
       "Month",
       "Selected leaves",
       "Refit hours",
-      "Validation MAE\n(EUR/MWh)",
-      "Following-month MAE\n(EUR/MWh)"
+      "Validation MAE (EUR/MWh)",
+      "Following-month MAE (EUR/MWh)"
     ],
     [
       "FR",
@@ -2406,10 +2437,10 @@
   "17": [
     [
       "Market",
-      "Portfolio\n(GW)",
-      "Baseline outside\n(%)",
-      "Post-injection outside\n(all hours, %)",
-      "Post-injection outside\n(active hours, %)"
+      "Portfolio (GW)",
+      "Baseline outside (%)",
+      "Post-injection outside (all hours, %)",
+      "Post-injection outside (active hours, %)"
     ],
     [
       "FR",
@@ -2487,183 +2518,217 @@
       "Market",
       "Dependence",
       "Settlement",
-      "Feedback policy",
-      "Risk gain:\nprice taking",
-      "Risk gain:\nfeedback",
-      "Interaction",
-      "95% CI"
+      "Policy",
+      "Mean change Taker",
+      "Mean change Feedback",
+      "Interaction Value",
+      "Interaction 95% CI",
+      "Tail mean change Value",
+      "Tail mean change 95% CI"
     ],
     [
       "FR",
       "Historical",
       "EPQC",
-      "Linear PQC",
+      "Linear",
       "5.01",
       "-0.91",
       "-5.92",
-      "[-7.41, -4.45]"
+      "[-7.41, -4.45]",
+      "5.36",
+      "[-2.05, 12.28]"
     ],
     [
       "FR",
       "Historical",
       "EPQC",
-      "Nonlinear EPQC",
+      "Nonlinear",
       "5.01",
       "-0.96",
       "-5.97",
-      "[-7.55, -4.50]"
+      "[-7.55, -4.50]",
+      "5.71",
+      "[-1.13, 12.35]"
     ],
     [
       "FR",
       "Historical",
       "GBT",
-      "Linear PQC",
+      "Linear",
       "9.70",
       "1.66",
       "-8.05",
-      "[-10.31, -6.03]"
+      "[-10.31, -6.03]",
+      "9.09",
+      "[0.60, 19.42]"
     ],
     [
       "FR",
       "Historical",
       "GBT",
-      "Nonlinear EPQC",
+      "Nonlinear",
       "9.70",
       "2.18",
       "-7.52",
-      "[-9.73, -5.58]"
+      "[-9.73, -5.58]",
+      "9.85",
+      "[0.31, 21.60]"
     ],
     [
       "FR",
-      "Profit CRPS selection",
+      "Profit CRPS",
       "EPQC",
-      "Linear PQC",
+      "Linear",
       "6.11",
       "-2.38",
       "-8.50",
-      "[-10.54, -6.49]"
+      "[-10.54, -6.49]",
+      "9.87",
+      "[-1.74, 22.82]"
     ],
     [
       "FR",
-      "Profit CRPS selection",
+      "Profit CRPS",
       "EPQC",
-      "Nonlinear EPQC",
+      "Nonlinear",
       "6.11",
       "-2.05",
       "-8.16",
-      "[-10.19, -6.15]"
+      "[-10.19, -6.15]",
+      "10.95",
+      "[-1.10, 24.42]"
     ],
     [
       "FR",
-      "Profit CRPS selection",
+      "Profit CRPS",
       "GBT",
-      "Linear PQC",
+      "Linear",
       "12.71",
       "1.22",
       "-11.49",
-      "[-14.11, -9.01]"
+      "[-14.11, -9.01]",
+      "18.94",
+      "[5.71, 32.93]"
     ],
     [
       "FR",
-      "Profit CRPS selection",
+      "Profit CRPS",
       "GBT",
-      "Nonlinear EPQC",
+      "Nonlinear",
       "12.71",
       "2.10",
       "-10.60",
-      "[-13.19, -8.13]"
+      "[-13.19, -8.13]",
+      "20.78",
+      "[5.90, 37.00]"
     ],
     [
       "ES",
       "Historical",
       "EPQC",
-      "Linear PQC",
+      "Linear",
       "11.70",
       "0.12",
       "-11.59",
-      "[-13.42, -9.84]"
+      "[-13.42, -9.84]",
+      "13.93",
+      "[3.65, 28.32]"
     ],
     [
       "ES",
       "Historical",
       "EPQC",
-      "Nonlinear EPQC",
+      "Nonlinear",
       "11.70",
       "0.58",
       "-11.12",
-      "[-13.14, -9.04]"
+      "[-13.14, -9.04]",
+      "15.21",
+      "[5.90, 28.40]"
     ],
     [
       "ES",
       "Historical",
       "GBT",
-      "Linear PQC",
+      "Linear",
       "14.29",
       "1.06",
       "-13.23",
-      "[-15.24, -11.35]"
+      "[-15.24, -11.35]",
+      "15.99",
+      "[4.50, 30.65]"
     ],
     [
       "ES",
       "Historical",
       "GBT",
-      "Nonlinear EPQC",
+      "Nonlinear",
       "14.29",
       "1.36",
       "-12.93",
-      "[-15.17, -10.78]"
+      "[-15.17, -10.78]",
+      "14.09",
+      "[4.73, 26.36]"
     ],
     [
       "ES",
-      "Profit CRPS selection",
+      "Profit CRPS",
       "EPQC",
-      "Linear PQC",
+      "Linear",
       "11.93",
       "-1.31",
       "-13.24",
-      "[-15.31, -11.27]"
+      "[-15.31, -11.27]",
+      "17.89",
+      "[3.83, 35.14]"
     ],
     [
       "ES",
-      "Profit CRPS selection",
+      "Profit CRPS",
       "EPQC",
-      "Nonlinear EPQC",
+      "Nonlinear",
       "11.93",
       "-0.73",
       "-12.67",
-      "[-14.94, -10.47]"
+      "[-14.94, -10.47]",
+      "18.15",
+      "[6.85, 32.65]"
     ],
     [
       "ES",
-      "Profit CRPS selection",
+      "Profit CRPS",
       "GBT",
-      "Linear PQC",
+      "Linear",
       "15.42",
       "-0.04",
       "-15.46",
-      "[-18.45, -12.75]"
+      "[-18.45, -12.75]",
+      "20.08",
+      "[5.72, 36.50]"
     ],
     [
       "ES",
-      "Profit CRPS selection",
+      "Profit CRPS",
       "GBT",
-      "Nonlinear EPQC",
+      "Nonlinear",
       "15.42",
       "0.44",
       "-14.98",
-      "[-18.07, -12.19]"
+      "[-18.07, -12.19]",
+      "17.82",
+      "[6.44, 31.45]"
     ]
   ],
   "19": [
     [
       "Market",
       "Policy",
-      "Mean profit:\nweight 0",
-      "Mean profit:\nweight 0.5",
-      "Gross-revenue\nchange",
-      "Throughput-cost\nsaving",
-      "Impact-cost\nsaving",
-      "Net-profit\nchange"
+      "Mean profit λ = 0",
+      "Mean profit λ = 0.5",
+      "Gross-revenue change",
+      "Throughput-cost saving",
+      "Impact-cost saving",
+      "Net-profit change"
     ],
     [
       "FR",
@@ -2730,14 +2795,8 @@
     [
       "Market",
       "Method",
-      "Out-of-sample R²",
-      "Test hourly\nobservations"
-    ],
-    [
-      "FR",
-      "Linear SCM",
-      "0.618",
-      "10,103"
+      "Held-out R²",
+      "Test hourly observations"
     ],
     [
       "FR",
@@ -2746,62 +2805,68 @@
       "10,103"
     ],
     [
-      "ES",
+      "FR",
       "Linear SCM",
-      "0.854",
-      "9,952"
+      "0.618",
+      "10,103"
     ],
     [
       "ES",
       "GBT",
       "0.956",
       "9,952"
+    ],
+    [
+      "ES",
+      "Linear SCM",
+      "0.854",
+      "9,952"
     ]
   ],
   "21": [
     [
       "Market",
-      "Parent -> price",
-      "Mean |direct flow|\n(EUR/MWh)"
+      "Price-node parent",
+      "Mean absolute direct Shapley Flow (EUR/MWh)"
     ],
     [
       "FR",
-      "carbon",
+      "Carbon price",
       "69.4"
     ],
     [
       "FR",
-      "nuclear",
+      "Nuclear availability",
       "42.3"
     ],
     [
       "FR",
-      "load",
+      "Load forecast",
       "32.5"
     ],
     [
       "FR",
-      "reservoir",
+      "Reservoir filling",
       "26.3"
     ],
     [
       "ES",
-      "gas",
+      "Gas price",
       "67.8"
     ],
     [
       "ES",
-      "solar",
+      "Solar forecast",
       "15.8"
     ],
     [
       "ES",
-      "wind",
+      "Wind forecast",
       "11.3"
     ],
     [
       "ES",
-      "load",
+      "Load forecast",
       "8.6"
     ]
   ],
@@ -2809,11 +2874,11 @@
     [
       "Market",
       "Feature group",
-      "Typical-day mean |SHAP|\n(EUR/MWh)",
-      "Tail-day mean |SHAP|\n(EUR/MWh)",
+      "Typical-day mean |SHAP| (EUR/MWh)",
+      "Tail-day mean |SHAP| (EUR/MWh)",
       "Tail / typical",
-      "Relative-share\nchange (pp)",
-      "95% CI\n(pp)"
+      "Relative-share change (pp)",
+      "95% CI (pp)"
     ],
     [
       "FR",

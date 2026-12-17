@@ -1,0 +1,12 @@
+Method family,Key studies,Primary advance,Research setting,Task,Output,Role in this study
+Price forecasting benchmarks,Lago et al. [5],Statistical and neural benchmarks,"Nord Pool, PJM, Belgium, France and Germany",Comparable predictive performance,Point prices,Rolling model comparison
+Deep sequence models,Lim et al. [6]; Nie et al. [7]; Liu et al. [8],"Variable selection, temporal patches and variate attention",General time-series benchmarks,Temporal and covariate representation,"Quantiles [6] and point forecasts [7,8]","TFT-inspired, PatchTST and iTransformer forecasts"
+Pretraining and adaptation,Ansari et al. [9]; Hu et al. [10],Covariate-informed transfer; low-rank updates,Time series [9]; language models [10],Transfer and local adaptation,Forecasts; weight updates,Chronos-2 LoRA for portfolio scheduling
+Economic forecast evaluation,Maciejowska et al. [12],Intraday pattern measures,Two battery storage configurations,Forecast selection,Forecast properties; income,Comparison of accuracy and profit
+Distributional forecast value,Maciejowska et al. [11],Factor-QRA,German and Polish markets,Storage trading,Quantiles; trading value,Trading value of quantiles
+Risk-aware coordination,Ma et al. [14],Dependent scenarios and CVaR scheduling,Aggregators and charging operators,Risk preferences and profit allocation,Schedules and profit shares,Risk preferences in dispatch
+Stochastic battery trading,Hirsch and Ziel [15] (preprint),Joint predictive distributions in optimisation,German day-ahead market,Dependence and decision quality,Schedules and revenues,Dependence and battery schedules
+Price-maker storage,Xie and Xu [16],Price–quota curves and trust-region optimisation,Singapore electricity market,Decision-dependent prices,Bidding schedules,Capacity-dependent price response
+Bid-informed graphs,Li et al. [17],Graph-X bid graphs guided by marginal clearing,ISO New England,Supply and demand at clearing,Price forecasts,Information from market structure
+Explainable forecasting,Hertel et al. [19],Sampling-free Shapley explanations,"Synthetic, load and price series",Feature and temporal contributions,Forecasts; SHAP values,Attribution of forecast inputs
+Structural market models,Schreyer et al. [1],Structural models and Shapley Flow,French and Spanish markets,Regional price pathways,Price fit and flows,Regional price drivers

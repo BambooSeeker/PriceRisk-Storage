@@ -1,14 +1,20 @@
 [
   {
+    "figure": 1,
+    "path": "figures/Fig_01.png",
+    "sha256": "daf7cad86573f25dcc228fe78640ba057767285a2c09e8369505b55f21263e46",
+    "kind": "embedded manuscript artwork"
+  },
+  {
     "figure": 2,
     "path": "figures/Fig_02.png",
-    "sha256": "954914d54959db47cf01b225e8338c601f54d9308858b6b09ca08771f85d67ac",
+    "sha256": "bcf2cafe5a7c210db109db466f1c9b7a0bda8ce24d10bb4efc4c850f6fcf938f",
     "kind": "embedded manuscript artwork"
   },
   {
     "figure": 3,
     "path": "figures/Fig_03.png",
-    "sha256": "3172ca2d9a2969caf5f76b331122231322abca7e3a353b4ca077a76dbe469069",
+    "sha256": "9c1014805e5f5b00036b646e0c94439ee28633f23139b8236edaeab4841a905c",
     "kind": "embedded manuscript artwork"
   },
   {
@@ -20,19 +26,19 @@
   {
     "figure": 5,
     "path": "figures/Fig_05.png",
-    "sha256": "2219aaaf0b2daff24c2d0b578098de8ec50e03eaa49dbc09076b37c673055de6",
+    "sha256": "3bc00755605b67ac8f706f278794d3660dcffcf45dff442d9a677af1ea572b06",
     "kind": "embedded manuscript artwork"
   },
   {
     "figure": 6,
     "path": "figures/Fig_06.png",
-    "sha256": "d7200c8a4ef847ac135280b5900c397b7edf0cf5db61d1c5ea66c60adf7634f3",
+    "sha256": "b5c9530952e9906d7bb385892134439afef00c54c3009bcaddee4502ab5d34b3",
     "kind": "embedded manuscript artwork"
   },
   {
     "figure": 7,
     "path": "figures/Fig_07.png",
-    "sha256": "2c3663d52b4849888caed234b000f2d0b93fd3c5d7ed9f1574da0b44bb79927e",
+    "sha256": "a422cc2aa12ee995453391f91019912b990a3782ff1b89b2d66436df2e161d74",
     "kind": "embedded manuscript artwork"
   },
   {

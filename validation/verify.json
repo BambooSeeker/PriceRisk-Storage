@@ -1,7 +1,9 @@
 {
   "files_verified": 1251,
+  "tail_comparisons": 16,
+  "tail_intervals_positive": 12,
   "tables_checked": 20,
-  "numeric_cells_checked": 1364,
+  "numeric_cells_checked": 1426,
   "realised_daily_rows": 14280,
   "risk_comparisons": 40,
   "joint_daily_rows": 17136,
@@ -11,7 +13,20 @@
   "dependence_daily_rows": 21420,
   "dependence_comparisons": 60,
   "shap_explanations_checked": 48,
+  "figure_files": 12,
+  "changed_days": 332,
+  "changed_on_idle_days": 272,
+  "weekly_schedules": 70,
+  "price_impact_decompositions": 2,
+  "recent_window_leads": 21,
+  "selected_extreme_days": 24,
+  "spanish_residual_load_leads": 7,
+  "support_hours": 8760,
+  "support_categories": 108,
+  "lower_profit_crps": 6,
+  "lower_mean_profit": 4,
+  "fig1_inputs": 11,
+  "fig1_scenarios_checked": 2555,
   "status": "passed",
-  "mode": "verify",
-  "elapsed_seconds": 1.764999999999418
+  "mode": "verify"
 }

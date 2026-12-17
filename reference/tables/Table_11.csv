@@ -1,5 +1,4 @@
-Market,Configuration,CVaR weight,Mean-profit change (EUR/day),Mean-profit change (EUR/day),P5 change (EUR/day),P5 change (EUR/day)
-Market,Configuration,CVaR weight,Estimate,95% CI,Estimate,95% CI
+Market,Configuration,CVaR weight,Mean-profit change (EUR/day) Estimate,Mean-profit change (EUR/day) 95% CI,P5 change (EUR/day) Estimate,P5 change (EUR/day) 95% CI
 FR,Unrestricted variable attention,0,-1.06,"[-3.00, 0.85]",4.88,"[-1.96, 9.82]"
 FR,Unrestricted variable attention,0.25,-1.23,"[-2.92, 0.44]",5.01,"[2.36, 8.74]"
 FR,Unrestricted variable attention,0.5,-1.34,"[-2.74, 0.05]",4.49,"[1.07, 7.55]"

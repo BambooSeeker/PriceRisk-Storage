@@ -1,6 +1,4 @@
-Market,Month,Selected leaves,Refit hours,"Validation MAE
-(EUR/MWh)","Following-month MAE
-(EUR/MWh)"
+Market,Month,Selected leaves,Refit hours,Validation MAE (EUR/MWh),Following-month MAE (EUR/MWh)
 FR,1,31,4278,85.91,101.99
 FR,2,31,4287,98.09,16.83
 FR,3,7,4286,16.56,36.98

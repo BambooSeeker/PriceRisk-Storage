@@ -1,9 +1,4 @@
-Market,"Capacity
-(GW)","Mean-gain 95% CI
-(kEUR/day)","Price-taker P5
-(kEUR/day)","EPQC P5
-(kEUR/day)","Positive-gain
-days (%)"
+Market,Capacity (GW),Mean-gain 95% CI (kEUR/day),Price-taker P5 (kEUR/day),EPQC P5 (kEUR/day),Positive-gain days (%)
 FR,0.12,"[-0.39, -0.16]",1.46,1.39,39.0
 FR,1,"[-1.60, 0.19]",5.81,7.45,48.7
 FR,1.5,"[-0.27, 2.57]",3.34,9.77,55.0
